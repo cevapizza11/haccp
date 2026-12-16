@@ -424,6 +424,57 @@ a{color:var(--gold)}
   html{color-scheme:light}
   body{background:#fff!important;color:#000!important}
 }
+
+/* ══ NOUVEAUX MODULES ══ */
+.btn-blue,.modal-pdf-btn{color:var(--ink)}
+.test-ban{background:var(--violet-bg);color:var(--violet-hi);font-size:12px;padding:7px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.test-ban button{background:none;border:1px solid currentColor;border-radius:8px;color:inherit;font-size:12px;padding:6px 10px;cursor:pointer;flex:none}
+.m-duo{display:flex;gap:8px}.m-duo>*{flex:1;min-width:0}.m-duo select{padding:10px;border:1px solid var(--border);border-radius:8px;font-size:16px}
+.m-duo .role-toggle{flex:none}
+#app-screen input:not([type=checkbox]),#app-screen select,#app-screen textarea,.dlg-in{font-size:16px!important}
+.m-lien{display:block;width:100%;min-height:44px;background:none;border:none;color:var(--text-2);font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;margin-top:6px}
+.m-tete{display:flex;justify-content:space-between;align-items:flex-start}.m-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.m-info{font-size:13px;color:var(--orange)}.m-info:not(:empty){margin-bottom:10px}
+.dlg-msg{white-space:pre-line;font-size:15px;line-height:1.5;margin-bottom:16px}
+.role-toggle{min-height:36px}
+.ct-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:8px;color:var(--text);cursor:pointer;font-size:13px}
+.ct-b{flex:1;min-width:0}.ct-b b{display:block;font-size:14px;font-weight:600}.ct-b small{color:var(--text-2);font-size:12px}.ct-ic{font-size:24px}
+.g-ok{color:var(--green);--c:var(--green)}.g-warn{color:var(--orange);--c:var(--orange)}.g-nc{color:var(--red);--c:var(--red)}
+.hs-n{font-size:32px;font-weight:700;min-width:48px;text-align:center}
+.cyc.ok{--c:var(--green)}.cyc.warn{--c:var(--orange);border-color:var(--orange)}.cyc.nc{--c:var(--red);border-color:var(--red)}
+.cyc-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:10px}.cyc-t{font-size:22px;font-weight:700;color:var(--c);white-space:nowrap}
+.cyc-bar{margin-bottom:6px;height:8px}.cyc-bar div{height:100%;background:var(--c)}.cyc.nc .cyc-m{color:var(--red)}
+.cyc-ban{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;padding:11px 14px;border-radius:10px;border:1px solid var(--c);background:var(--surface);color:var(--text);font-size:13px;line-height:1.45;margin-bottom:10px;cursor:pointer}
+.cyc-ban.ok{--c:var(--green-deep)}.cyc-ban.warn{--c:var(--orange)}.cyc-ban.nc{--c:var(--red)}.cyc-ban span:last-child{color:var(--gold);white-space:nowrap}
+.brs>div{display:grid;grid-template-columns:1fr auto;font-size:13px;gap:5px 10px;padding:8px 0}.brs em{color:var(--text-2);font-style:normal;font-size:12px;display:block}
+.brs i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--surface-3);overflow:hidden}.brs i b{display:block;height:100%;background:var(--c)}
+.sc-c{text-align:center;padding:24px}.sc-n{font-size:76px;font-weight:700;line-height:1}.sc-n small{font-size:20px;color:var(--text-2);font-weight:500}.sc-m{font-size:18px;font-weight:600;margin-top:6px}
+.sc-tr{display:flex;align-items:flex-end;gap:3px}.sc-tr div{flex:1;text-align:center;min-width:0}.sc-tr i{display:block;background:var(--c);border-radius:3px 3px 0 0}.sc-tr span,.sc-tr small{font-size:10px;color:var(--text-2)}
+.au-res{display:flex;align-items:center;gap:16px;margin-bottom:8px}.au-sc{font-size:44px;font-weight:700;line-height:1}.au-sc small{font-size:18px}
+.au-fix{position:sticky;top:58px;z-index:50;background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.au-mini{font-size:22px;font-weight:700}.au-l{font-size:14px;font-weight:500;line-height:1.45;margin-bottom:10px}.au-l>span:first-child:not(.status-pill){color:var(--gold)}
+.au-q .type-seg{display:grid;grid-template-columns:1fr 1fr;margin:0}.au-q .type-seg button,#ct-form .type-seg button{min-height:44px;font-size:13px}
+.type-seg button.active{border-color:var(--gold);color:var(--gold)}.type-seg .rC.active{border-color:var(--green);color:var(--green)}.type-seg .rP.active{border-color:var(--orange);color:var(--orange)}.type-seg .rN.active{border-color:var(--red);color:var(--red)}
+.au-note{margin-top:8px}.au-note input,.ed-nb input{width:100%;min-width:0;padding:10px;border:1px solid var(--border);border-radius:8px}
+.act{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border)}.act:last-child{border:0}.act-b b{display:block;font-size:14px;font-weight:600}.act-b small{display:block;color:var(--text-2);font-size:12px;margin-top:3px}
+.act-d{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:none}.act.fait .act-b b{color:var(--text-2);text-decoration:line-through}
+.act-ed label input{margin-top:5px}.ed-nom{display:grid;grid-template-columns:72px 1fr;gap:10px}.ed-pt{border-left:2px solid var(--border);padding-left:12px;margin-bottom:16px}.ed-pt .field{margin-bottom:8px}.ed-nb{display:flex;gap:8px;margin-top:8px}
+.seuils p{font-size:13px;line-height:1.55;margin-bottom:8px}.seuils b{color:var(--gold);font-weight:600}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.content{overflow:visible}
+.au-fix{top:calc(var(--safe-top) + 78px)}#cc-edit,#cfg-score,.au-q{scroll-margin-top:100px}.home-tile:last-child:nth-child(odd){grid-column:1/-1}.m-tete{align-items:center;margin-bottom:8px}.m-tete .back-btn{margin:0}
+.au-mes{margin-bottom:12px}.au-mes label{display:block;font-size:13px;color:var(--text-2);margin-bottom:6px}.au-mes>div{display:flex;align-items:center;gap:10px;font-size:20px}.au-mes input{width:130px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:22px!important;font-weight:600}.au-mes small{display:block;font-size:13px;margin-top:6px;color:var(--text-2)}.au-mes small.g-ok{color:var(--green)}.au-mes small.g-nc{color:var(--red)}
+.tour{display:flex;align-items:center;gap:14px;width:100%;min-height:76px;text-align:left;background:var(--surface-2);border:1.5px solid var(--gold);border-radius:14px;padding:14px;margin-bottom:10px;color:var(--text);cursor:pointer}
+.tour.g-ok,.tour.g-warn,.tour.g-nc{color:var(--text);border-color:var(--c)}.tour .ct-b b{font-size:16px}.tour .ct-b small{font-size:13px}.t-ic{font-size:28px}
+.t-et{font-size:14px;font-weight:700;background:var(--gold);color:var(--ink);border-radius:10px;padding:9px 14px}.tour.g-ok .t-et,.tour.g-warn .t-et{background:none;color:var(--c);font-size:18px;padding:0}
+.tour.g-nc .ct-b small{color:var(--red)}.tour[class*=g-] .t-et{white-space:nowrap}
+.tps.ok{border-color:var(--green-deep)}.tps.nc{border-color:var(--red)}.tps-l{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:13px}.tps-l span{display:flex;justify-content:space-between;gap:8px}
+.info-block:has(>#t-tour[style*="none"]){display:none}
+.tc-l{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}.tc-l:last-child{border:0}.tc-nom{flex:1;min-width:0;background:none;border:0;color:var(--text);font-size:14px;line-height:1.4;text-align:left;cursor:pointer}.tc-nom i{color:var(--gold);font-style:normal}.tc-nom small{display:block;color:var(--text-2);font-size:12px;margin-top:2px}
+.tc-ch{display:flex;gap:6px;flex:none}.tc-ch .cat-chip{padding:8px 11px;min-height:40px}.pe-c{display:flex;gap:10px;align-items:center;font-size:14px;min-height:44px}.pe-c input{width:20px;height:20px}#tc-edit{scroll-margin-top:90px}.au-q,.tps{scroll-margin-top:170px}
+.cu-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cu-2 .au-mes input{width:84px}.cu-es{margin-bottom:12px;font-size:13px}.cu-es div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--border)}
+.cu-ok{font-size:14px;margin-bottom:6px}.cu-ok b{display:block;font-size:30px;line-height:1.2}.cu-t{text-align:center;padding:8px 0 14px}.cu-t b{display:block;font-size:52px;line-height:1.1;color:var(--gold)}.cu-t span{font-size:14px;color:var(--text-2)}#cu-o,#cu-n{min-height:44px;font-size:14px}
+#app-screen .grid2>*,#app-screen .sign-row>*{min-width:0}#app-screen input,#app-screen select{min-width:0;max-width:100%}
 </style>
 </head>
 <body>
@@ -502,7 +553,7 @@ a{color:var(--gold)}
     <div class="topbar-left">
       <div class="topbar-logo">🐚</div>
       <div>
-        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.16/12/2026 22:43</span></div>
+        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.16/12/2026 23:47</span></div>
         <div class="topbar-sub" id="topbar-date">—</div>
       </div>
     </div>
@@ -519,7 +570,10 @@ a{color:var(--gold)}
     <!-- ACCUEIL -->
     <div class="page active" id="page-home">
       <!-- Bannières alertes relevés manquants -->
+      <div id="tours-home"></div><div id="cuis-home"></div>
+      <div id="cycles-container"></div>
       <div id="alertes-container"></div>
+      <button class="ct-row" id="hs-score" onclick="goTo('score')"></button>
       <div class="chips">
         <div class="chip"><div class="chip-num" id="s-ok">0</div><div class="chip-lbl">OK aujourd'hui</div></div>
         <div class="chip"><div class="chip-num" id="s-nc" style="color:var(--red)">0</div><div class="chip-lbl">Non-conformités</div></div>
@@ -529,11 +583,6 @@ a{color:var(--gold)}
 
       <div class="section-label">Modules de contrôle</div>
       <div class="home-grid">
-        <button class="home-tile" onclick="goTo('temps')">
-          <div class="tile-icon icon-blue"><svg viewBox="0 0 24 24"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div>
-          <div class="tile-title">Températures</div>
-          <div class="tile-meta" id="ht-temps">Frigos &amp; congélos</div>
-        </button>
         <button class="home-tile" onclick="goTo('reception')">
           <div class="tile-icon icon-teal"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
           <div class="tile-title">Réception</div>
@@ -559,6 +608,8 @@ a{color:var(--gold)}
           <div class="tile-title">Non-conform.</div>
           <div class="tile-meta" id="ht-nc">Actions correctives</div>
         </button>
+        <button class="home-tile" onclick="goTo('refroid')"><div class="tile-icon icon-blue"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></div><div class="tile-title">Refroidissement</div><div class="tile-meta" id="ht-refroid"></div></button>
+        <button class="home-tile" onclick="goTo('controles')"><div class="tile-icon icon-teal"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><div class="tile-title">Mes contrôles</div><div class="tile-meta" id="ht-ctrl"></div></button>
       </div>
 
       <div class="section-label">Derniers enregistrements</div>
@@ -578,9 +629,10 @@ a{color:var(--gold)}
           </button>
         </div>
         <div class="grid2">
-          <div class="field" style="margin:0"><label>Session</label><select id="t-session"><option>Ouverture</option><option>Midi</option><option>Fermeture</option></select></div>
+          <div class="field" style="margin:0"><label>Session</label><select id="t-session"><option>Matin</option><option>Midi</option><option>Soir</option></select></div>
           <div class="field" style="margin:0"><label>Responsable</label><input type="text" id="t-agent" placeholder="Prénom"></div>
         </div>
+        <div class="info-block" style="margin-top:10px"><p id="t-tour" style="display:none"></p></div>
         <!-- Grille dynamique générée par JS -->
         <div id="temps-dynamic-grid"></div>
         <div class="field"><label>Observations</label><textarea id="t-obs" placeholder="RAS — ou détails d'une anomalie..."></textarea></div>
@@ -802,6 +854,59 @@ a{color:var(--gold)}
       <div class="card" id="nc-list"><div class="empty-state">Aucune NC enregistrée</div></div>
     </div>
 
+    <!-- ══ NOUVEAUX MODULES ══ -->
+    <div class="page" id="page-score">
+      <button class="back-btn" onclick="goTo('home')"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg> Retour</button>
+      <div class="card" id="sc-vide" style="font-size:15px;line-height:1.5"></div><div id="sc-plein"><div class="card sc-c" id="sc-top"></div>
+      <div class="section-label">14 derniers jours</div><div class="card"><div class="sc-tr" id="sc-tr"></div></div>
+      <div class="section-label">D'où viennent les points</div><div class="card" id="sc-p"></div>
+      <div class="section-label">À corriger pour remonter</div><div id="sc-l"></div></div>
+      <button class="m-lien" id="sc-cfg" style="color:var(--gold)" onclick="goTo('admin');document.getElementById('cfg-score').scrollIntoView()">⚙️ Saison, jours de fermeture et règles du score</button>
+    </div>
+    <div class="page" id="page-refroid">
+      <button class="back-btn" onclick="goTo('home')"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg> Retour</button>
+      <div class="section-label" style="margin-top:0">En cours</div><div id="rf-cycles"></div>
+      <div class="section-label">Nouveau suivi</div>
+      <div class="card">
+        <div class="type-seg"><button type="button" id="op-froid" class="active" onclick="choisirOp('froid')">❄️ Refroidir</button><button type="button" id="op-chaud" onclick="choisirOp('chaud')">🔥 Remettre en T°</button></div>
+        <div class="info-block"><p id="rf-but">Objectif à cœur : 10 °C ou moins, en 2 h maximum.</p></div>
+        <div class="field"><label for="rf-produit">Produit</label><input type="text" id="rf-produit" placeholder="Ex : sauce crème"></div>
+        <div class="grid2"><div class="field"><label for="rf-tdep">T° à cœur (°C)</label><input type="text" id="rf-tdep" inputmode="decimal" oninput="infoDep()" placeholder="°C"></div><div class="field"><label for="rf-heure">Heure de départ</label><input type="time" id="rf-heure"></div></div>
+        <div class="field"><label for="rf-qte">Quantité (facultatif)</label><input type="text" id="rf-qte" placeholder="Ex : 5 L"></div>
+        <div id="rf-info" class="m-info"></div>
+        <button class="btn btn-blue" onclick="demarrerCycle()">Lancer le chrono</button>
+      </div>
+      <div class="section-label">Derniers suivis</div><div class="card" id="rf-hist"></div>
+    </div>
+    <div class="page" id="page-controles">
+      <div class="m-tete"><button class="back-btn" onclick="goTo('home')"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg> Retour</button><button class="role-toggle" id="ct-gerer" onclick="goTo('ctrlcfg')">⚙️ Gérer</button></div>
+      <div id="ct-list"></div><div id="ct-form"></div>
+    </div>
+    <div class="page" id="page-ctrlcfg">
+      <button class="back-btn" onclick="goTo('controles')"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg> Retour aux contrôles</button>
+      <div id="cc-edit"></div>
+      <div class="section-label" style="margin-top:0">Mes contrôles</div><div id="cc-list"></div>
+      <button class="btn btn-blue" onclick="editerCtrl()">+ Créer un contrôle</button>
+      <div class="section-label">Ou partir d'un modèle</div><div class="m-chips" id="cc-mod"></div>
+    </div>
+    <div class="page" id="page-tour">
+      <div id="au-home"><div class="m-tete"><button class="back-btn" onclick="goTo('home')"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg> Retour</button><button class="role-toggle" id="tour-reg" onclick="goTo('tourcfg')">⚙️ Régler les tours</button></div>
+      <div id="tours-page"></div><div id="cuis-page"></div><div id="tour-midi"></div>
+      <div class="section-label">À corriger</div><div class="card" id="au-actions"></div>
+      <div class="section-label">Derniers tours</div><div id="au-passes"></div></div>
+      <div id="au-form"></div>
+    </div>
+    <div class="page" id="page-tourcfg">
+      <button class="back-btn" onclick="goTo('tour')"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg> Retour aux tours</button>
+      <div class="card"><div class="card-title" style="margin-bottom:12px">Heures limites</div>
+        <div class="grid2"><div class="field"><label for="tc-hm">☀️ Matin, avant</label><input type="time" id="tc-hm" onchange="reglerHeure()"></div><div class="field"><label for="tc-hs">🌙 Soir, avant</label><input type="time" id="tc-hs" onchange="reglerHeure()"></div></div>
+        <div class="share-row"><div class="card-sub">Demander aussi un relevé de températures le midi (avant 15h)</div><button class="cat-chip" id="tc-midi" onclick="togMidi()"></button></div></div>
+      <div id="tc-edit"></div>
+      <div class="card"><div class="card-title">Ce que le manager contrôle</div><div class="card-sub" style="margin:4px 0 8px">Touche Matin ou Soir pour ajouter ou retirer un point. Touche son texte pour le modifier. Matin : <b id="tc-nMatin"></b> points. Soir : <b id="tc-nSoir"></b> points.</div><div class="card-sub">🌡️ Les températures des frigos et congélateurs sont toujours dans les deux tours.</div><button class="m-lien" style="color:var(--gold)" onclick="goTo('config')">Gérer les frigos et congélateurs →</button></div>
+      <button class="btn btn-blue" onclick="editerPoint()">+ Ajouter un point</button>
+      <div id="tc-list"></div>
+    </div>
+
     <!-- HISTORIQUE -->
     <div class="page" id="page-history">
       <div class="section-label" style="margin-top:4px">Historique &amp; Export PDF</div>
@@ -817,11 +922,11 @@ a{color:var(--gold)}
           <option value="nettoyage">🧹 Nettoyage</option>
           <option value="huile">🔥 Huile friture</option>
           <option value="fournisseur">📦 Traçabilité</option>
-          <option value="nc">⚠ Non-conformités</option>
+          <option value="nc">⚠ Non-conformités</option><option value="tour">🔎 Tours de contrôle</option><option value="refroid">⏱ Refroidissement</option><option value="custom">📋 Contrôles perso</option>
         </select>
       </div>
       <div style="display:flex;gap:8px;margin-bottom:12px">
-        <button class="btn" style="flex:1;background:var(--gold);color:white;padding:9px" onclick="applyHistFilter()">
+        <button class="btn" style="flex:1;background:var(--gold);color:white;padding:9px" onclick="renderHistory()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           Filtrer
         </button>
@@ -859,7 +964,7 @@ a{color:var(--gold)}
       <div class="ccp-item">
         <div style="display:flex;align-items:flex-start">
           <span class="ccp-num ccp-red">CCP1</span>
-          <div><div style="font-size:13px;font-weight:600">Cuisson moules vapeur</div><div style="font-size:12px;color:var(--text-2);margin-top:2px">T° cœur ≥ 90°C pendant 90 secondes · Coquilles ouvertes</div><div style="font-size:12px;color:var(--red);margin-top:2px">NC → prolonger cuisson ou écarter lot</div></div>
+          <div><div style="font-size:13px;font-weight:600">Cuisson moules vapeur</div><div style="font-size:12px;color:var(--text-2);margin-top:2px">T° cœur ≥ 90°C pendant 90 secondes · Coquilles ouvertes · Cuisson test avant chaque service</div><div style="font-size:12px;color:var(--red);margin-top:2px">NC → prolonger cuisson ou écarter lot</div></div>
         </div>
       </div>
       <div class="ccp-item">
@@ -1020,6 +1125,29 @@ a{color:var(--gold)}
           <div style="font-size:12px;color:var(--text-2);margin-top:2px">Fonctionnement, réglages, règles et seuils</div>
         </div>
       </a>
+      <div class="rapport-card" style="display:flex;align-items:center;gap:12px;padding:14px">
+        <div style="flex:1"><div style="font-size:13px;font-weight:600">Tours de contrôle matin et soir</div><div style="font-size:12px;color:var(--text-2);margin-top:2px">Points à vérifier par le manager, heures limites</div></div>
+        <button onclick="goTo('tourcfg')" class="role-toggle" style="padding:8px 14px">🔎 Ouvrir</button>
+      </div>
+      <div class="rapport-card" style="display:flex;align-items:center;gap:12px;padding:14px">
+        <div style="flex:1"><div style="font-size:13px;font-weight:600">Contrôles personnalisés</div><div style="font-size:12px;color:var(--text-2);margin-top:2px">Créer, modifier ou retirer un contrôle</div></div>
+        <button onclick="goTo('ctrlcfg')" class="role-toggle" style="padding:8px 14px">📋 Ouvrir</button>
+      </div>
+      <div class="section-label" id="cfg-score">Score d'hygiène</div>
+      <div class="rapport-card"><div style="font-size:13px;font-weight:600;margin-bottom:8px">Saison</div><div class="grid2"><div class="field"><label for="sa-du">Ouverture</label><input type="date" id="sa-du" onchange="reglerSaison()"></div><div class="field"><label for="sa-au">Fermeture (facultatif)</label><input type="date" id="sa-au" onchange="reglerSaison()"></div></div><div class="card-sub" style="margin-bottom:12px">En dehors de ces dates, aucun contrôle n'est attendu : pas d'alerte et pas de score. Tu peux quand même faire des essais.</div><div style="font-size:13px;font-weight:600;margin-bottom:8px">Jours de fermeture</div><div class="m-chips" id="fermes"></div><div class="card-sub">Aucun contrôle n'est attendu ces jours-là, ils ne font pas baisser le score.</div><button class="m-lien" style="color:var(--gold)" onclick="goTo('score')">Voir le score →</button></div>
+      <div class="section-label">Tous les seuils surveillés</div>
+      <div class="rapport-card seuils">
+        <p><b>Réfrigérateur</b> −2 à +4 °C. <b>Bac légumes</b> 0 à +6 °C. <b>Congélateur</b> −25 à −15 °C. Plus de 3 °C hors plage : NC.</p>
+        <p><b>Réception</b> jusqu'à 4 °C conforme, 4 à 8 °C à vérifier, au-delà de 8 °C refus. DLC du jour ou dépassée : à écarter.</p>
+        <p><b>Huile</b> moins de 20 % conforme, 20 à 24,9 % à filtrer, 25 % et plus : NC et vidange.</p>
+        <p><b>Relevés manquants</b> tours de contrôle et relevé du midi : alerte à <span class="hlim"></span>.</p>
+        <p><b>Refroidissement</b> 10 °C à cœur en 2 h maximum. Orange à 1 h 30, rouge et NC critique après 2 h.</p>
+        <p><b>Remise en température</b> 63 °C à cœur en 1 h maximum. Orange à 45 min, rouge et NC critique après 1 h.</p>
+        <p><b>Contrôles personnalisés</b> réponse « Non » ou mesure hors de tes limites : NC modérée.</p>
+        <p><b>Tours de contrôle</b> points ★ comptés double. Moins de 80 % ou un point ★ non conforme : tour en NC. Températures obligatoires. Mesure hors limite : point non conforme. <b>Cuisson test des moules</b> avant chaque service : 90 °C à cœur tenus 90 secondes et coquilles ouvertes, sinon on prolonge la cuisson. Test non validé : pas de moules au service.</p>
+        <p><b>Score sur 100</b> contrôles faits sur 7 jours : 50. NC ouvertes : 25 (−5 mineure, −10 modérée, −20 critique). Résultats conformes : 15. Actions correctives à l'heure : 10 (−5 par retard). Vert dès 85, orange dès 70, rouge en dessous.</p>
+        <p class="card-sub">Les durées de 2 h et 1 h viennent de l'arrêté du 21 décembre 2009 (annexe IV), écrit pour la restauration collective. Ici elles servent de repère de bonne pratique.</p>
+      </div>
       <div class="section-label">Alertes relevés manquants</div>
       <div class="rapport-card">
         <div style="font-size:13px;font-weight:600;margin-bottom:10px">Notifications push — Rappels automatiques</div>
@@ -1028,7 +1156,7 @@ a{color:var(--gold)}
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
           <span id="notif-btn-label">Activer les notifications</span>
         </button>
-        <div style="font-size:11px;color:var(--text-2);margin-top:8px">Rappels si aucun relevé de températures n'a été fait à 10h30, 15h et 20h.</div>
+        <div style="font-size:11px;color:var(--text-2);margin-top:8px">Rappels si un tour de contrôle ou le relevé du midi n'est pas fait à <span class="hlim"></span>.</div>
       </div>
 
       <div class="section-label">Gestion des employés &amp; rôles</div>
@@ -1055,6 +1183,9 @@ a{color:var(--gold)}
             <label style="display:flex;align-items:center;gap:4px;font-size:12px;background:var(--bg);padding:5px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer"><input type="checkbox" value="huile" checked> 🔥 Huile</label>
             <label style="display:flex;align-items:center;gap:4px;font-size:12px;background:var(--bg);padding:5px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer"><input type="checkbox" value="fournisseur" checked> 📦 Traçabilité</label>
             <label style="display:flex;align-items:center;gap:4px;font-size:12px;background:var(--bg);padding:5px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer"><input type="checkbox" value="nc" checked> ⚠ NC</label>
+            <label style="display:flex;align-items:center;gap:4px;font-size:12px;background:var(--bg);padding:5px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer"><input type="checkbox" value="tour" checked> 🔎 Tours de contrôle</label>
+            <label style="display:flex;align-items:center;gap:4px;font-size:12px;background:var(--bg);padding:5px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer"><input type="checkbox" value="refroid" checked> ⏱ Refroidissement</label>
+            <label style="display:flex;align-items:center;gap:4px;font-size:12px;background:var(--bg);padding:5px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer"><input type="checkbox" value="custom" checked> 📋 Contrôles perso</label>
           </div>
         </div>
         <div id="rpt-preview" style="display:none" class="rapport-stat"></div>
@@ -1078,13 +1209,13 @@ a{color:var(--gold)}
 
   </div>
   <nav class="nav">
-    <button class="nav-btn active" id="nav-home" onclick="goTo('home')">
+    <button class="nav-btn active" id="nav-home" onclick="finReleve();goTo('home')">
       <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
       <span class="nav-label">Accueil</span>
     </button>
-    <button class="nav-btn" id="nav-temps" onclick="goTo('temps')">
-      <svg viewBox="0 0 24 24"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
-      <span class="nav-label">Temp.</span>
+    <button class="nav-btn" id="nav-tour" onclick="goTo('tour')">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8 11l2 2 4-4"/></svg>
+      <span class="nav-label">Tour</span>
     </button>
     <button class="nav-btn" id="nav-reception" onclick="goTo('reception')">
       <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
@@ -1205,8 +1336,10 @@ window._auth = auth;
 window._db = db;
 window._col = (name) => collection(db, name);
 window._doc = (col, id) => doc(db, col, id);
-window._addDoc = addDoc;
-window._setDoc = setDoc;
+// Sans réseau, Firebase garde la saisie sur l'appareil et l'envoie plus tard : on n'attend pas sa réponse
+const _envoi = p => Promise.race([p, new Promise(ok => setTimeout(ok, navigator.onLine ? 8000 : 400))]);
+window._addDoc = (...a) => _envoi(addDoc(...a));
+window._setDoc = (...a) => _envoi(setDoc(...a));
 window._getDoc = getDoc;
 window._serverTS = serverTimestamp;
 window._query = query;
@@ -1214,7 +1347,7 @@ window._where = where;
 window._orderBy = orderBy;
 window._limit = limit;
 window._getDocs = getDocs;
-window._deleteDoc = deleteDoc;
+window._deleteDoc = (...a) => _envoi(deleteDoc(...a));
 window._signOut = signOut;
 window._signIn = (e,p) => signInWithEmailAndPassword(auth, e, p);
 window._signUp = (e,p) => createUserWithEmailAndPassword(auth, e, p);
@@ -1279,6 +1412,7 @@ const JOURS = ['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'
 const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 
 function setSyncState(s){
+  if(s==='ok' && !navigator.onLine) s='offline';
   const dot = document.getElementById('sync-dot');
   const lbl = document.getElementById('sync-label');
   if(s==='ok'){ dot.className='sync-dot'; lbl.textContent='Sync'; }
@@ -1287,6 +1421,7 @@ function setSyncState(s){
 }
 
 function showToast(msg, dur=2800){
+  if(!navigator.onLine && msg.startsWith('✓')) msg = '✓ Gardé sur l\'appareil, envoyé au retour du réseau';
   const t = document.getElementById('toast');
   t.textContent = msg; t.classList.add('show');
   setTimeout(() => t.classList.remove('show'), dur);
@@ -1353,6 +1488,7 @@ window.removePhoto = removePhoto;
 async function uploadPhoto(module, docId) {
   const pending = _pendingPhotos[module];
   if(!pending) return null;
+  if(!navigator.onLine){ showToast('Photo non envoyée : pas de réseau',3500); return null; }
   try {
     setSyncState('syncing');
     const path = `haccp/${TODAY}/${module}/${docId}_${Date.now()}.jpg`;
@@ -1528,9 +1664,9 @@ function majDateEtSession(){
   const hh = document.getElementById('h-heure');
   if(hh) hh.value = timeNow();
   const h = NOW.getHours();
-  let session = 'Ouverture';
+  let session = 'Matin';
   if(h >= 11 && h < 16) session = 'Midi';
-  else if(h >= 18 && h < 23) session = 'Fermeture';
+  else if(h >= 18 && h < 23) session = 'Soir';
   const sel = document.getElementById('t-session');
   if(sel) sel.value = session;
 }
@@ -1739,7 +1875,7 @@ async function toggleRole(uid, currentRole, prenom) {
   if(currentRole === 'admin') { showToast('Impossible de modifier un administrateur'); return; }
   const newRole = currentRole === 'manager' ? 'employe' : 'manager';
   const label = newRole === 'manager' ? `Promouvoir ${prenom} en Manager ?` : `Rétrograder ${prenom} en Employé ?`;
-  if(!confirm(label)) return;
+  if(!await dlgConfirm(label)) return;
   try {
     await window._setDoc(window._doc('users', uid), { role: newRole }, { merge: true });
     showToast(`✓ ${prenom} → ${newRole==='manager'?'Manager':'Employé'}`);
@@ -1749,26 +1885,26 @@ async function toggleRole(uid, currentRole, prenom) {
 window.toggleRole = toggleRole;
 
 async function validerCompte(uid, nom){
-  if(!confirm(`Valider le compte de ${nom} ? Il pourra utiliser l'appli HACCP.`)) return;
+  if(!await dlgConfirm(`Valider le compte de ${nom} ? Il pourra utiliser l'appli HACCP.`)) return;
   try { await window._setDoc(window._doc('users', uid), { valide:true, refuse:false, retire:false }, { merge:true }); showToast(`✓ ${nom} validé`); loadEmpList(); }
   catch(e){ showToast('Erreur : ' + e.message); }
 }
 async function refuserCompte(uid, nom){
-  if(!confirm(`Refuser le compte de ${nom} ? Il n'aura accès à rien.`)) return;
+  if(!await dlgConfirm(`Refuser le compte de ${nom} ? Il n'aura accès à rien.`)) return;
   try { await window._setDoc(window._doc('users', uid), { valide:false, refuse:true }, { merge:true }); showToast(`${nom} refusé`); loadEmpList(); }
   catch(e){ showToast('Erreur : ' + e.message); }
 }
 // 17/11/2026 : retirer l'accès (le compte est gardé, on peut le rendre plus tard avec « ✅ Rendre l'accès »)
 async function retirerAcces(uid, nom){
   if(uid === window._uid){ showToast('Impossible de retirer ton propre accès'); return; }
-  if(!confirm(`Retirer l'accès de ${nom} ?\n\nIl ne pourra plus utiliser l'appli HACCP, mais son compte est gardé : tu pourras lui rendre l'accès quand tu veux.`)) return;
+  if(!await dlgConfirm(`Retirer l'accès de ${nom} ?\n\nIl ne pourra plus utiliser l'appli HACCP, mais son compte est gardé : tu pourras lui rendre l'accès quand tu veux.`)) return;
   try { await window._setDoc(window._doc('users', uid), { valide:false, refuse:false, retire:true }, { merge:true }); showToast(`🚫 Accès retiré à ${nom}`); loadEmpList(); }
   catch(e){ showToast('Erreur : ' + e.message); }
 }
 // 17/11/2026 : supprimer le compte (la fiche employé est effacée de la liste ; les relevés déjà faits sont gardés pour la traçabilité HACCP)
 async function supprimerCompte(uid, nom){
   if(uid === window._uid){ showToast('Impossible de supprimer ton propre compte'); return; }
-  if(!confirm(`Supprimer définitivement le compte de ${nom} ?\n\nIl disparaît de la liste des employés. Les relevés qu'il a déjà faits restent dans le classeur HACCP.\n\nCette action ne peut pas être annulée.`)) return;
+  if(!await dlgConfirm(`Supprimer définitivement le compte de ${nom} ?\n\nIl disparaît de la liste des employés. Les relevés qu'il a déjà faits restent dans le classeur HACCP.\n\nCette action ne peut pas être annulée.`)) return;
   try { await window._deleteDoc(window._doc('users', uid)); showToast(`🗑️ Compte de ${nom} supprimé`); loadEmpList(); }
   catch(e){
     if(e.code === 'permission-denied') showToast('Suppression bloquée par les règles Firebase — utilise « Retirer l\'accès » en attendant');
@@ -1782,9 +1918,9 @@ window.supprimerCompte = supprimerCompte;
 
 // ── ALERTES RELEVÉS MANQUANTS ───────────────────────────────────────────
 const SESSIONS_HEURES = [
-  { session:'Ouverture', heure:10, minute:30 },
+  { session:'Matin', heure:10, minute:30 },
   { session:'Midi',      heure:15, minute:0  },
-  { session:'Fermeture', heure:20, minute:0  },
+  { session:'Soir', heure:18, minute:30  },
 ];
 
 async function checkAlertes() {
@@ -1794,7 +1930,7 @@ async function checkAlertes() {
       window._where('type','==','temps'),
       window._where('date','==',TODAY), window._limit(20));
     const snap = await window._getDocs(q);
-    const sessions = snap.docs.map(d => d.data().session);
+    const sessions = snap.docs.map(d => ses(d.data().session));
     const _d = new Date(), hNow = _d.getHours() * 60 + _d.getMinutes();
 
     let manquants = [];
@@ -1809,7 +1945,7 @@ async function checkAlertes() {
     renderAlertes(manquants);
     // Badge rouge nav admin
     const dot = document.getElementById('nav-notif-dot');
-    if(dot) dot.style.display = manquants.length > 0 ? 'block' : 'none';
+    if(dot) dot.style.display = manquants.length > 0 && ouvert(TODAY) ? 'block' : 'none';
   } catch(e) {}
 }
 
@@ -1858,13 +1994,13 @@ function scheduleNotifChecks() {
         window._where('type','==','temps'),
         window._where('date','==',TODAY), window._limit(20));
       const snap = await window._getDocs(q);
-      const sessions = snap.docs.map(d=>d.data().session);
+      const sessions = await sessionsFaites();
       SESSIONS_HEURES.forEach(s => {
         const deadline = s.heure * 60 + s.minute;
         // Déclencher dans les 10 min suivant la deadline
         if(hNow >= deadline && hNow < deadline + 10 && !sessions.includes(s.session)) {
           new Notification('⚠ HACCP — Moule & Smile', {
-            body: `Relevé de températures "${s.session}" non effectué !`,
+            body: s.session==='Midi' ? 'Relevé de températures du midi non effectué !' : MOM[s.session][1]+' pas terminé !',
             icon: '/favicon.ico',
             tag: 'haccp-' + s.session
           });
@@ -1883,7 +2019,7 @@ function updateNotifStatus() {
   }
   if(Notification.permission === 'granted') {
     el.style.background='var(--green-bg)'; el.style.borderColor='var(--green-deep)';
-    el.innerHTML='<p style="color:var(--green)">✓ Notifications activées — rappels automatiques à 10h30, 15h et 20h</p>';
+    el.innerHTML='<p style="color:var(--green)">✓ Notifications activées — rappels automatiques à '+heuresTxt()+'</p>';
     if(btn) btn.textContent = 'Notifications activées ✓';
   } else if(Notification.permission === 'denied') {
     el.style.background='var(--bg)'; el.style.borderColor='var(--red)';
@@ -1905,7 +2041,7 @@ async function previewRapport() {
   const modules = [...document.querySelectorAll('#page-admin input[type=checkbox]:checked')].map(c=>c.value);
   showToast('⏳ Chargement des données...');
   try {
-    const q = window._query(window._col('haccp_records'), window._limit(1000));
+    const q = window._query(window._col('haccp_records'), window._where('date','>=',from), window._where('date','<=',to));
     const snap = await window._getDocs(q);
     _rapportRecs = snap.docs.map(d=>d.data())
       .filter(r => r.date >= from && r.date <= to && modules.includes(r.type))
@@ -1933,7 +2069,7 @@ async function exportRapportPDF() {
   showToast('⏳ Génération PDF...');
   const ok = await loadJsPDF();
   if(!ok) { showToast('Erreur chargement PDF'); return; }
-  const doc = buildPDFContent(_rapportRecs, `Rapport HACCP — Moule & Smile`, `${from} → ${to}`);
+  const doc = buildPDFContent(_rapportRecs, `Rapport HACCP — Moule & Smile`, `${from} au ${to}`);
   doc.save(`Rapport_HACCP_${from}_${to}.pdf`);
   showToast('✓ PDF exporté !');
 }
@@ -1947,7 +2083,7 @@ async function exportRapportWord() {
   const to   = document.getElementById('rpt-to').value;
 
   const typeLabFr = {temps:'Températures',reception:'Réception',nettoyage:'Nettoyage',
-    huile:'Huile friture',fournisseur:'Traçabilité',nc:'Non-conformité'};
+    huile:'Huile friture',fournisseur:'Traçabilité',nc:'Non-conformité',tour:'Tours de contrôle',refroid:'Refroidissement',custom:'Contrôles perso'};
   const ncCount = _rapportRecs.filter(r=>r.hasNC).length;
   const days    = new Set(_rapportRecs.map(r=>r.date)).size;
 
@@ -2086,7 +2222,7 @@ async function exportRapportWord() {
         group.map(r=>[r.date,r.time,(r.typeNC||'—').substring(0,30),gM[r.grav]||'—',r.agent||'—',(r.action||'—').substring(0,40),r.statut==='closed'?'Résolue':'En cours']),
         [1200,900,2800,1200,1400,2800,1726], group.map(r=>r.statut!=='closed')
       );
-    }
+    } else { const L=lignesExport(type,group); body += wTable(L.h,L.r,L.w.map(x=>Math.round(x*43)),group.map(r=>r.hasNC)); }
     body += spacer();
   });
 
@@ -2242,7 +2378,7 @@ window.addFournisseur = addFournisseur;
 
 async function delFournisseur(idx) {
   const nom = _fournisseurs[idx].nom;
-  if(!confirm(`Supprimer "${nom}" ?`)) return;
+  if(!await dlgConfirm(`Supprimer "${nom}" ?`)) return;
   _fournisseurs.splice(idx, 1);
   await saveFournisseurs();
   renderFournConfig(); refreshFournSelects();
@@ -2390,7 +2526,7 @@ window.addAppareil = addAppareil;
 
 async function delAppareil(idx) {
   const nom = _appareils[idx].nom;
-  if (!confirm(`Supprimer "${nom}" ? Les enregistrements existants ne seront pas affectés.`)) return;
+  if(!await dlgConfirm(`Supprimer "${nom}" ? Les enregistrements existants ne seront pas affectés.`)) return;
   _appareils.splice(idx, 1);
   await saveAppareils();
   renderTempsGrid();
@@ -2433,9 +2569,9 @@ async function saveTemps(){
   };
   try {
     setSyncState('syncing');
-    const docRef_temps = await window._addDoc(window._col('haccp_records'), rec);
-    const photoURL_temps = await uploadPhoto('temps', docRef_temps.id);
-    if(photoURL_temps) await window._setDoc(docRef_temps, { photoURL: photoURL_temps }, { merge:true });
+    const photoURL_temps = await uploadPhoto('temps', window._uid || 'x');
+    if(photoURL_temps) rec.photoURL = photoURL_temps;
+    await window._addDoc(window._col('haccp_records'), rec);
     setSyncState('ok');
     showToast('✓ Relevé enregistré et synchronisé');
     if(hasNC) setTimeout(()=>showToast('⚠ Anomalie détectée — créer une non-conformité',3500),3000);
@@ -2490,9 +2626,9 @@ async function saveReception(){
   };
   try {
     setSyncState('syncing');
-    const docRef_recep = await window._addDoc(window._col('haccp_records'), rec);
-    const photoURL_recep = await uploadPhoto('reception', docRef_recep.id);
-    if(photoURL_recep) await window._setDoc(docRef_recep, { photoURL: photoURL_recep }, { merge:true });
+    const photoURL_recep = await uploadPhoto('reception', window._uid || 'x');
+    if(photoURL_recep) rec.photoURL = photoURL_recep;
+    await window._addDoc(window._col('haccp_records'), rec);
     setSyncState('ok');
     showToast('✓ Réception enregistrée et synchronisée');
     resetChecks('rc');
@@ -2588,9 +2724,9 @@ async function saveFourn(){
   };
   try {
     setSyncState('syncing');
-    const docRef_fourn = await window._addDoc(window._col('haccp_records'), rec);
-    const photoURL_fourn = await uploadPhoto('fournisseur', docRef_fourn.id);
-    if(photoURL_fourn) await window._setDoc(docRef_fourn, { photoURL: photoURL_fourn }, { merge:true });
+    const photoURL_fourn = await uploadPhoto('fournisseur', window._uid || 'x');
+    if(photoURL_fourn) rec.photoURL = photoURL_fourn;
+    await window._addDoc(window._col('haccp_records'), rec);
     setSyncState('ok');
     showToast('✓ Lot enregistré et synchronisé');
     document.getElementById('f-fourn').value='';
@@ -2629,9 +2765,9 @@ async function saveNC(){
   };
   try {
     setSyncState('syncing');
-    const docRef_nc = await window._addDoc(window._col('haccp_records'), rec);
-    const photoURL_nc = await uploadPhoto('nc', docRef_nc.id);
-    if(photoURL_nc) await window._setDoc(docRef_nc, { photoURL: photoURL_nc }, { merge:true });
+    const photoURL_nc = await uploadPhoto('nc', window._uid || 'x');
+    if(photoURL_nc) rec.photoURL = photoURL_nc;
+    await window._addDoc(window._col('haccp_records'), rec);
     setSyncState('ok');
     showToast('✓ Non-conformité enregistrée');
     document.getElementById('ncf-desc').value='';
@@ -2730,7 +2866,7 @@ async function renderHistory(){
   if(!df.value) df.value = jourLocal(d30);
   if(!dt.value) dt.value = jourLocal(today);
   try {
-    const q = window._query(window._col('haccp_records'), window._limit(500));
+    const q = window._query(window._col('haccp_records'), window._where('date','>=',df.value), window._where('date','<=',dt.value));
     const snap = await window._getDocs(q);
     _allHistRecs = snap.docs.map(d=>d.data()).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));
     applyHistFilter();
@@ -2882,7 +3018,7 @@ function buildPDFContent(recs, titre, periode){
   const { jsPDF } = window.jspdf;
   const doc = new jsPDF({ orientation:'landscape', unit:'mm', format:'a4' });
   const W=297, H=210, M=10;
-  const typeLabPDF={temps:'Températures',reception:'Réception',nettoyage:'Nettoyage',huile:'Huile friture',fournisseur:'Traçabilité',nc:'Non-conformité'};
+  const typeLabPDF={temps:'Températures',reception:'Réception',nettoyage:'Nettoyage',huile:'Huile friture',fournisseur:'Traçabilité',nc:'Non-conformité',refroid:'Refroidissement et remise en température',custom:'Contrôles personnalisés',tour:'Tours de contrôle matin et soir'};
 
   function drawHeader(pn,tp){
     doc.setFillColor(24,95,165); doc.rect(0,0,W,18,'F');
@@ -2993,6 +3129,10 @@ function buildPDFContent(recs, titre, periode){
         if(y>H-15){doc.addPage();y=22;}
         drawTblRow([r.date,r.time,(r.typeNC||'—').substring(0,28),gM[r.grav]||'—',r.agent||'—',(r.action||'—').substring(0,60),r.statut==='closed'?'Résolue':'En cours'],cw,M,y,ri,r.statut!=='closed'); y+=6;
       });
+    } else {
+      const L=lignesExport(type,group);
+      drawTblHeaders(L.h,L.w,M,y); y+=7;
+      L.r.forEach((v,ri)=>{ if(y>H-15){doc.addPage();y=22;} drawTblRow(v,L.w,M,y,ri,group[ri].hasNC); y+=6; });
     }
     y+=6;
 
@@ -3038,9 +3178,9 @@ async function exportPDF(){
   const from = document.getElementById('hist-date-from').value;
   const to = document.getElementById('hist-date-to').value;
   const type = document.getElementById('hist-type').value;
-  const typeStr = type ? typeLabels[type] : 'Tous modules';
+  const typeStr = type ? typeLabelsLong[type] : 'Tous modules';
   const titre = 'Registre HACCP — ' + typeStr;
-  const periode = (from||'—') + ' → ' + (to||'—');
+  const periode = (from||'—') + ' au ' + (to||'—');
   const doc = buildPDFContent(_filteredRecs, titre, periode);
   doc.save('HACCP_MouleSmile_' + (from||'') + '_' + (to||'') + '.pdf');
   showToast('✓ PDF exporté !');
@@ -3166,7 +3306,7 @@ function selectClasseurCat(cat){ _classeurActiveCat = cat; renderClasseurCats();
 window.selectClasseurCat = selectClasseurCat;
 
 async function addClasseurCategory(){
-  const name = prompt('Nom de la catégorie ou du fournisseur (ex : Rentokil — Dératisation)');
+  const name = await dlgPrompt('Nom de la catégorie ou du fournisseur (ex : Rentokil — Dératisation)');
   if(!name || !name.trim()) return;
   const trimmed = name.trim();
   if(_classeurConfig.categories.includes(trimmed)){ showToast('Cette catégorie existe déjà'); return; }
@@ -3224,7 +3364,7 @@ function renderClasseurDocPanel(){
 async function deleteClasseurDoc(id){
   const target = _classeurDocs.find(d => d.id === id);
   if(!target) return;
-  if(!confirm(`Supprimer « ${target.name} » ?`)) return;
+  if(!await dlgConfirm(`Supprimer « ${target.name} » ?`)) return;
   try{
     await window._deleteDoc(window._doc('classeurDocuments', id));
     if(target.type === 'upload' && target.storagePath){
@@ -3405,7 +3545,7 @@ async function saveRapportToClasseur(){
   const ok = await loadJsPDF();
   if(!ok){ showToast('Erreur chargement PDF'); return; }
   try{
-    const pdfDoc = buildPDFContent(_rapportRecs, `Rapport HACCP — Moule & Smile`, `${from} → ${to}`);
+    const pdfDoc = buildPDFContent(_rapportRecs, `Rapport HACCP — Moule & Smile`, `${from} au ${to}`);
     const blob = pdfDoc.output('blob');
     const fileName = `Rapport_HACCP_${from}_${to}.pdf`;
     const storagePath = `classeur/${Date.now()}_${fileName}`;
@@ -3490,6 +3630,364 @@ async function renderClasseurShareView(){
 window.renderClasseurShareView = renderClasseurShareView;
 
 
+
+// ══════════════════════════════════════════════════════════════════════
+//  MODULES AJOUTÉS : refroidissement, contrôles perso, tours de contrôle, score
+// ══════════════════════════════════════════════════════════════════════
+const X=s=>classeurEsc(s==null?'':String(s));
+const $i=id=>document.getElementById(id);
+const frJ=d=>d?d.split('-').reverse().join('/'):'—';
+const jPlus=(d,n)=>{ const x=new Date(d+'T12:00'); x.setDate(x.getDate()+n); return jourLocal(x); };
+const dureeTxt=m=>{ m=Math.max(0,Math.round(m)); return m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0'); };
+const nb=v=>{ const x=parseFloat(String(v).replace(',','.')); return isNaN(x)?null:x; };
+const nbTxt=v=>String(v).replace('.',',');
+Object.assign(typeLabels,{refroid:'⏱ Refroid. / remise T°',custom:'📋 Contrôle perso',tour:'🔎 Tour de contrôle'});
+Object.assign(typeLabelsLong,{refroid:'Refroidissement / remise en température',custom:'Contrôle personnalisé',tour:'Tour de contrôle'});
+
+// ── Boîtes de dialogue intégrées ──
+function dlg(msg,champ){ return new Promise(ok=>{
+  const o=document.createElement('div'); o.className='modal-overlay open'; o.style.zIndex=900;
+  o.innerHTML='<div class="modal-sheet"><div class="modal-handle"></div><div class="modal-body"><p class="dlg-msg"></p>'+(champ?'<div class="field"><input type="text" class="dlg-in" aria-label="Réponse"></div>':'')+'<div class="m-duo"><button class="btn btn-teal dlg-no">Annuler</button><button class="btn btn-blue dlg-ok">Confirmer</button></div></div></div>';
+  o.querySelector('.dlg-msg').textContent=msg; const i=o.querySelector('.dlg-in');
+  const fin=v=>{ o.remove(); ok(v); };
+  o.querySelector('.dlg-no').onclick=()=>fin(champ?null:false); o.querySelector('.dlg-ok').onclick=()=>fin(champ?i.value:true);
+  o.onclick=e=>{ if(e.target===o) fin(champ?null:false); }; document.body.appendChild(o); if(i) i.focus();
+}); }
+const dlgConfirm=m=>dlg(m,false), dlgPrompt=m=>dlg(m,true);
+
+async function lire(col,...f){ const s=await window._getDocs(window._query(window._col(col),...f)); return s.docs.map(d=>({_id:d.id,...d.data()})); }
+const lireGenre=g=>lire('config',window._where('genre','==',g));
+// Relevés des 35 derniers jours : lus une fois, puis seulement ceux du jour (économise les lectures Firebase)
+let _cacheR=null;
+async function lireRecs(){ if(!_cacheR||_cacheR.j!==TODAY) _cacheR={j:TODAY,r:await lire('haccp_records',window._where('date','>=',jPlus(TODAY,-35)))}; else { const d=await lire('haccp_records',window._where('date','==',TODAY)); _cacheR.r=[..._cacheR.r.filter(x=>x.date!==TODAY),...d]; } return _cacheR.r; }
+async function ecrire(fn,msg){ try{ setSyncState('syncing'); const r=await fn(); setSyncState('ok'); if(msg) showToast(msg); return r; }catch(e){ setSyncState('offline'); showToast(e.code==='permission-denied'?'⚠ Non autorisé : demande au gérant':'⚠ Non enregistré : '+e.message,4000); throw e; } }
+const base=()=>({date:TODAY,time:timeNow(),uid:window._uid,ts:window._serverTS()});
+
+// ── 1. REFROIDISSEMENT / REMISE EN TEMPÉRATURE ─────────────────────────
+const OPS={
+  froid:{nom:'Refroidissement',max:120,alerte:90,cible:10,ok:t=>t<=10,but:'10 °C ou moins, en 2 h maximum',dep:t=>t<63?'Départ sous 63 °C : indique l\'heure où le produit est passé sous 63 °C.':''},
+  chaud:{nom:'Remise en température',max:60,alerte:45,cible:63,ok:t=>t>=63,but:'63 °C ou plus, en 1 h maximum',dep:t=>t>10?'Départ au-dessus de 10 °C : indique l\'heure où le produit a dépassé 10 °C.':''}
+};
+let _op='froid', _cycles=[];
+function choisirOp(o){ _op=o; ['froid','chaud'].forEach(k=>$i('op-'+k).classList.toggle('active',k===o)); $i('rf-but').textContent='Objectif à cœur : '+OPS[o].but+'.'; infoDep(); }
+function infoDep(){ const t=nb($i('rf-tdep').value); $i('rf-info').textContent=t==null?'':OPS[_op].dep(t); }
+async function demarrerCycle(){
+  const produit=$i('rf-produit').value.trim(), t=nb($i('rf-tdep').value), h=$i('rf-heure').value;
+  if(!produit){ showToast('Indique le produit'); return; }
+  if(t==null||t<-30||t>120){ showToast('Indique la température de départ (en °C)'); return; }
+  let deb=Date.now();
+  if(h&&h!==timeNow()){ const d=new Date(); const [a,b]=h.split(':'); d.setHours(+a,+b,0,0); if(d>new Date()) d.setDate(d.getDate()-1); deb=d.getTime(); if(Date.now()-deb>6*3600000){ showToast('Vérifie l\'heure de départ : elle date de plus de 6 h'); return; } }
+  await ecrire(()=>window._addDoc(window._col('config'),{genre:'cycle',op:_op,produit,qte:$i('rf-qte').value.trim(),tDep:t,debutTs:deb,agent:window._prenom||'N/A',releves:[]}),'✓ Chrono lancé');
+  ['rf-produit','rf-qte','rf-tdep'].forEach(i=>$i(i).value=''); $i('rf-info').textContent=''; renderRefroid();
+}
+function etatCycle(c){ const o=OPS[c.op], m=(Date.now()-c.debutTs)/60000; return {o,m,cl:m>o.max?'nc':m>=o.alerte?'warn':'ok',reste:o.max-m}; }
+async function renderRefroid(){ $i('rf-heure').value=timeNow(); _cycles=await lireGenre('cycle'); dessinerCycles();
+  const r=(await lireRecs()).filter(x=>x.type==='refroid').sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time)).slice(0,6);
+  $i('rf-hist').innerHTML=r.map(c=>`<div class="record-item" style="cursor:default"><div><div class="rec-title">${X(c.produit)}</div><div class="rec-meta">${frJ(c.date)} · ${nbTxt(c.tDep)} → ${nbTxt(c.tFin)} °C en ${dureeTxt(c.duree)} · ${X(c.agent)}</div></div><span class="status-pill ${c.hasNC?'pill-nc':'pill-ok'}">${c.hasNC?'NC':'OK'}</span></div>`).join('')||'<div class="empty-state">Rien pour l\'instant</div>'; }
+function dessinerCycles(){
+  const l=$i('rf-cycles'); if(!l) return;
+  l.innerHTML=_cycles.length?_cycles.map(c=>{ const e=etatCycle(c), d=c.releves.at(-1); return `<div class="card cyc ${e.cl}" data-id="${X(c._id)}">
+    <div class="cyc-top"><div><div class="card-title">${X(c.produit)}${c.qte?' · '+X(c.qte):''}</div><div class="card-sub">${e.o.nom} · départ ${nbTxt(c.tDep)} °C à ${new Date(c.debutTs).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})} · ${X(c.agent)}</div></div><div class="cyc-t"></div></div>
+    <div class="progress-wrap cyc-bar"><div></div></div>
+    <div class="card-sub cyc-m"></div>${d?`<div class="card-sub">Dernier relevé : <b>${nbTxt(d.t)} °C</b> après ${dureeTxt(d.min)}</div>`:''}
+    <div class="m-duo" style="margin-top:10px"><input class="sign-input" type="text" inputmode="text" aria-label="Température à cœur de ${X(c.produit)}" placeholder="T° à cœur (°C)"><button class="btn btn-blue" style="margin:0" onclick="releverCycle(this)">Relever</button></div>
+    <button class="m-lien" onclick="arreterCycle(this)">Produit jeté, arrêter le suivi</button></div>`; }).join(''):'<div class="card"><div class="empty-state">Aucun produit en cours</div></div>';
+  tickCycles();
+}
+function tickCycles(){ document.querySelectorAll('.cyc').forEach(el=>{ const c=_cycles.find(x=>x._id===el.dataset.id); if(!c) return; const e=etatCycle(c);
+  el.className='card cyc '+e.cl; el.querySelector('.cyc-t').textContent=dureeTxt(e.m); el.querySelector('.cyc-bar div').style.width=Math.min(100,e.m/e.o.max*100)+'%';
+  el.querySelector('.cyc-m').textContent=e.reste>0?`Encore ${dureeTxt(e.reste)} pour atteindre ${e.o.cible} °C`:`Temps dépassé de ${dureeTxt(-e.reste)} : produit à écarter`; }); bandeauCycles(); }
+function bandeauCycles(){ const b=$i('cycles-container'); if(!b) return; b.innerHTML=_cycles.map(c=>{ const e=etatCycle(c); return `<button class="cyc-ban ${e.cl}" onclick="goTo('refroid')"><span>⏱ <b>${X(c.produit)}</b><br>${e.reste>0?'Encore '+dureeTxt(e.reste)+' pour atteindre '+e.o.cible+' °C':'Temps dépassé de '+dureeTxt(-e.reste)}</span><span>Relever →</span></button>`; }).join(''); }
+const cycDe=b=>{ const el=b.closest('.cyc'); return {el,c:_cycles.find(x=>x._id===el.dataset.id)}; };
+async function releverCycle(b){
+  const {el,c}=cycDe(b), t=nb(el.querySelector('input').value), e=etatCycle(c);
+  if(t==null||t<-30||t>120){ showToast('Saisis la température à cœur'); return; }
+  if(!e.o.ok(t)){ await ecrire(()=>window._setDoc(window._doc('config',c._id),{releves:[...c.releves,{min:Math.round(e.m),t}]},{merge:true}),e.reste>0?`Relevé noté, encore ${dureeTxt(e.reste)}`:'⚠ Temps dépassé : produit à écarter'); return renderRefroid(); }
+  if(Math.round(e.m)>e.o.max) return finNC(c,t,e);
+  await finCycle(c,t,e,false,''); showToast('✓ Conforme : '+nbTxt(t)+' °C en '+dureeTxt(e.m)); renderRefroid();
+}
+async function arreterCycle(b){ const {c}=cycDe(b), e=etatCycle(c); if(!await dlgConfirm(`Arrêter le suivi de « ${c.produit} » ?\n\nIl sera noté non conforme et jeté.`)) return; const d=c.releves.at(-1); await finCycle(c,d?d.t:c.tDep,e,true,'Produit jeté'); renderRefroid(); }
+async function finNC(c,t,e){ const a=await dlgPrompt(`Temps dépassé : ${dureeTxt(e.m)} au lieu de ${dureeTxt(e.o.max)} maximum.\n\nQu'as-tu fait du produit ? (ex. : jeté)`); if(a===null) return; if(!a.trim()){ showToast('Indique l\'action faite'); return; } await finCycle(c,t,e,true,a.trim()); renderRefroid(); }
+async function finCycle(c,t,e,nc,action){
+  const duree=Math.round(e.m), debut=new Date(c.debutTs).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+  await ecrire(async()=>{
+    await window._addDoc(window._col('haccp_records'),{...base(),type:'refroid',op:c.op,produit:c.produit,qte:c.qte,tDep:c.tDep,tFin:t,debut,duree,agent:window._prenom||c.agent,releves:c.releves,action,hasNC:nc});
+    if(nc) await window._addDoc(window._col('haccp_records'),{...base(),type:'nc',typeNC:e.o.nom+' non conforme',desc:`${c.produit} : ${nbTxt(t)} °C après ${dureeTxt(duree)} (objectif ${e.o.but})`,grav:'3',agent:window._prenom||c.agent,action,statut:'open',hasNC:true});
+    await window._deleteDoc(window._doc('config',c._id));
+  },nc?'⚠ Non-conformité créée automatiquement':'');
+}
+setInterval(()=>{ if(_cycles.length) tickCycles(); },15000);
+
+// ── 2. CONTRÔLES PERSONNALISÉS ─────────────────────────────────────────
+const FREQ={jour:'Chaque jour',semaine:'Chaque semaine',mois:'Chaque mois',libre:'À la demande'};
+const MODELES=[
+  {nom:'Cuisson des moules',icon:'🦪',freq:'jour',points:[{l:'Température à cœur au thermomètre',t:'nb',min:90,max:120,u:'°C'},{l:'Coquilles ouvertes',t:'oui'}]},
+  {nom:'Désinfection des légumes',icon:'🥬',freq:'jour',points:[{l:'Dosage du produit respecté',t:'oui'},{l:'Rinçage à l\'eau potable',t:'oui'}]},
+  {nom:'Maintien au chaud',icon:'🍲',freq:'jour',points:[{l:'Température du bain-marie',t:'nb',min:63,max:95,u:'°C'}]},
+  {nom:'Tenue du personnel',icon:'🧑‍🍳',freq:'jour',points:[{l:'Tenues propres',t:'oui'},{l:'Pas de bijoux, cheveux attachés',t:'oui'}]},
+  {nom:'Lave-vaisselle',icon:'🍽️',freq:'semaine',points:[{l:'Température de rinçage',t:'nb',min:80,max:95,u:'°C'}]},
+  {nom:'Trousse de secours',icon:'🩹',freq:'mois',points:[{l:'Trousse complète',t:'oui'},{l:'Dates vérifiées',t:'oui'}]}
+];
+let _ctrls=[], _ctrl=null, _edit=null;
+async function chargerCtrls(){ const s=await window._getDoc(window._doc('config','controles')); _ctrls=s.exists()?s.data().list||[]:[]; }
+const sauverCtrls=m=>ecrire(()=>window._setDoc(window._doc('config','controles'),{list:_ctrls}),m);
+function debutPeriode(f,d=TODAY){ if(f==='mois') return d.slice(0,8)+'01'; if(f==='semaine'){ const x=new Date(d+'T12:00').getDay(); return jPlus(d,-((x+6)%7)); } return d; }
+async function renderControles(){
+  await chargerCtrls(); const r=(await lireRecs()).filter(x=>x.type==='custom');
+  $i('ct-gerer').style.display=isManager()?'':'none'; $i('ct-form').innerHTML='';
+  $i('ct-list').innerHTML=_ctrls.map(c=>{ const d=r.filter(x=>x.ctrlId===c.id).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time))[0], fait=d&&c.freq!=='libre'&&d.date>=debutPeriode(c.freq);
+    return `<button class="ct-row" onclick="ouvrirCtrl('${X(c.id)}')"><span class="ct-ic">${X(c.icon||'📋')}</span><span class="ct-b"><b>${X(c.nom)}</b><small>${FREQ[c.freq]}${d?' · dernier le '+frJ(d.date):' · jamais fait'}</small></span><span class="status-pill ${fait?'pill-ok':c.freq==='libre'?'':'pill-warn'}">${fait?'Fait':c.freq==='libre'?'Ouvrir':'À faire'}</span></button>`; }).join('')||'<div class="card"><div class="empty-state">Aucun contrôle. Ajoute le premier avec « Gérer ».</div></div>';
+}
+function ouvrirCtrl(id){ _ctrl=_ctrls.find(c=>c.id===id); if(!_ctrl) return;
+  $i('ct-list').innerHTML=''; $i('ct-form').innerHTML=`<div class="card"><div class="card-head"><span class="ct-ic">${X(_ctrl.icon)}</span><div><div class="card-title">${X(_ctrl.nom)}</div><div class="card-sub">${FREQ[_ctrl.freq]}</div></div></div>
+   ${_ctrl.points.map((p,i)=>`<div class="field" data-p="${i}"><label id="cl${i}">${X(p.l)}${p.t==='nb'?` (entre ${nbTxt(p.min)} et ${nbTxt(p.max)} ${X(p.u)})`:''}</label>${p.t==='oui'?`<div class="type-seg" role="group" aria-labelledby="cl${i}" style="margin:0"><button type="button" onclick="segChoix(this,'Oui')">Oui</button><button type="button" onclick="segChoix(this,'Non')">Non</button></div>`:`<input type="text" aria-labelledby="cl${i}" oninput="majCtrlNC()" placeholder="${p.t==='nb'?X(p.u):''}">`}</div>`).join('')}
+   <div class="field" id="ct-act" style="display:none"><label for="ct-action">Hors limite : action corrective faite</label><textarea id="ct-action" placeholder="Ce que tu as fait pour corriger"></textarea></div>
+   <div class="m-duo"><button class="btn btn-teal" onclick="renderControles()">Annuler</button><button class="btn btn-blue" onclick="validerCtrl()">Valider</button></div></div>`; scrollTo(0,0); }
+function segChoix(b,v){ b.parentNode.dataset.v=v; [...b.parentNode.children].forEach(x=>x.classList.toggle('active',x===b)); majCtrlNC(); }
+function lireCtrl(){ return [...document.querySelectorAll('#ct-form [data-p]')].map(f=>{ const p=_ctrl.points[f.dataset.p]; if(p.t==='oui'){ const v=f.querySelector('.type-seg').dataset.v||''; return {l:p.l,v,ok:v!=='Non'}; } const v=f.querySelector('input').value.trim(); if(p.t==='nb'){ const x=nb(v); return {l:p.l,v:x==null?'':nbTxt(x)+' '+(p.u||''),ok:x==null||(x>=p.min&&x<=p.max)}; } return {l:p.l,v,ok:true}; }); }
+function majCtrlNC(){ $i('ct-act').style.display=lireCtrl().some(r=>!r.ok)?'':'none'; }
+async function validerCtrl(){ const reps=lireCtrl(), v=reps.find(r=>!r.v); if(v){ showToast('À remplir : '+v.l); return; } const nc=reps.some(r=>!r.ok), action=$i('ct-action').value.trim(); if(nc&&!action){ showToast('Indique l\'action corrective'); return; }
+  await ecrire(async()=>{ await window._addDoc(window._col('haccp_records'),{...base(),type:'custom',ctrlId:_ctrl.id,ctrlNom:_ctrl.nom,icon:_ctrl.icon,agent:window._prenom||'N/A',reps,action:nc?action:'',hasNC:nc});
+    if(nc) await window._addDoc(window._col('haccp_records'),{...base(),type:'nc',typeNC:_ctrl.nom,desc:reps.filter(r=>!r.ok).map(r=>r.l+' : '+r.v).join(' / '),grav:'2',agent:window._prenom||'N/A',action,statut:'open',hasNC:true}); },nc?'⚠ Enregistré, non-conformité créée':'✓ Contrôle enregistré'); renderControles(); }
+async function renderCtrlCfg(){ await chargerCtrls(); _edit=null; $i('cc-edit').innerHTML='';
+  $i('cc-list').innerHTML=_ctrls.map(c=>`<div class="appareil-item"><div class="appareil-icon">${X(c.icon)}</div><div class="appareil-body"><div class="appareil-name">${X(c.nom)}</div><div class="appareil-range">${FREQ[c.freq]} · ${c.points.length} point${c.points.length>1?'s':''}</div></div><button class="role-toggle" onclick="editerCtrl('${X(c.id)}')">Modifier</button><button class="role-toggle" style="color:var(--red)" onclick="supprCtrl('${X(c.id)}')">Retirer</button></div>`).join('')||'<div class="empty-state">Aucun contrôle</div>';
+  $i('cc-mod').innerHTML=MODELES.map((m,i)=>_ctrls.some(c=>c.nom===m.nom)?'':`<button class="cat-chip" onclick="editerCtrl(null,${i})">${m.icon} ${X(m.nom)}</button>`).join(''); }
+function editerCtrl(id,mod){ const s=id?_ctrls.find(c=>c.id===id):mod!=null?MODELES[mod]:{nom:'',icon:'📋',freq:'jour',points:[{l:'',t:'oui'}]}; _edit=JSON.parse(JSON.stringify(s)); dessinerEdit(); }
+function dessinerEdit(){ const e=_edit; $i('cc-edit').innerHTML=`<div class="card"><div class="card-title" style="margin-bottom:12px">${e.id?'Modifier':'Nouveau contrôle'}</div>
+  <div class="ed-nom"><div class="field"><label for="ce-ic">Icône</label><input id="ce-ic" type="text" maxlength="8" value="${X(e.icon)}"></div><div class="field"><label for="ce-nom">Nom du contrôle</label><input id="ce-nom" type="text" value="${X(e.nom)}" placeholder="Ex : Contrôle de la machine à glaçons"></div></div>
+  <div class="field"><label for="ce-fr">Fréquence</label><select id="ce-fr">${Object.entries(FREQ).map(([k,v])=>`<option value="${k}" ${k===e.freq?'selected':''}>${v}</option>`).join('')}</select></div>
+  <div class="section-label">Points à vérifier</div>${e.points.map((p,i)=>`<div class="ed-pt" data-i="${i}"><div class="field"><label>Point ${i+1}</label><input class="p-l" type="text" value="${X(p.l)}" placeholder="Ex : Bac propre" aria-label="Intitulé du point ${i+1}"></div><div class="m-duo"><select class="p-t" aria-label="Type de réponse" onchange="syncEdit();dessinerEdit()"><option value="oui" ${p.t==='oui'?'selected':''}>Oui / Non</option><option value="nb" ${p.t==='nb'?'selected':''}>Mesure avec limites</option><option value="txt" ${p.t==='txt'?'selected':''}>Texte libre</option></select>${e.points.length>1?`<button class="role-toggle" style="color:var(--red)" onclick="syncEdit();_edit.points.splice(${i},1);dessinerEdit()">Enlever</button>`:''}</div>${p.t==='nb'?`<div class="ed-nb"><input class="p-mi" type="text" aria-label="Minimum" placeholder="Min" value="${X(p.min??'')}"><input class="p-ma" type="text" aria-label="Maximum" placeholder="Max" value="${X(p.max??'')}"><input class="p-u" type="text" aria-label="Unité" placeholder="°C" value="${X(p.u||'°C')}"></div>`:''}</div>`).join('')}
+  <button class="m-lien" style="color:var(--gold)" onclick="syncEdit();_edit.points.push({l:'',t:'oui'});dessinerEdit()">+ Ajouter un point</button>
+  <div class="m-duo"><button class="btn btn-teal" onclick="renderCtrlCfg()">Annuler</button><button class="btn btn-blue" onclick="enregCtrl()">Enregistrer</button></div></div>`; $i('cc-edit').scrollIntoView({block:'start'}); }
+function syncEdit(){ _edit.icon=$i('ce-ic').value.trim()||'📋'; _edit.nom=$i('ce-nom').value.trim(); _edit.freq=$i('ce-fr').value; _edit.points=[...document.querySelectorAll('.ed-pt')].map(d=>{ const g=c=>d.querySelector(c)?.value.trim(), t=g('.p-t'), p={l:g('.p-l'),t}; if(t==='nb'){ p.min=nb(g('.p-mi')); p.max=nb(g('.p-ma')); p.u=g('.p-u')||'°C'; } return p; }); }
+async function enregCtrl(){ syncEdit(); const e=_edit; if(!e.nom){ showToast('Donne un nom au contrôle'); return; } if(e.points.some(p=>!p.l)){ showToast('Un point n\'a pas d\'intitulé'); return; } if(e.points.some(p=>p.t==='nb'&&(p.min==null||p.max==null||p.min>p.max))){ showToast('Vérifie les limites min et max'); return; }
+  if(e.id) _ctrls=_ctrls.map(c=>c.id===e.id?e:c); else _ctrls.push({...e,id:'k'+Date.now().toString(36),cree:TODAY}); await sauverCtrls('✓ Contrôle enregistré'); renderCtrlCfg(); }
+async function supprCtrl(id){ const c=_ctrls.find(x=>x.id===id); if(!await dlgConfirm(`Retirer « ${c.nom} » ?\n\nLes contrôles déjà faits restent dans l'historique.`)) return; _ctrls=_ctrls.filter(x=>x.id!==id); await sauverCtrls('Contrôle retiré'); renderCtrlCfg(); }
+
+// ── 3. TOURS DE CONTRÔLE MATIN / SOIR + PLAN D'ACTIONS ─────────────────
+// k, thème, point, ★ critique, mesure, matin, soir
+const TOUR_DEPART=[
+ ['0-0','Personnel','Tenues propres et complètes, cheveux couverts',0,null,1,1],
+ ['0-1','Personnel','Mains lavées aux moments clés (arrivée, déchets, cru puis cuit)',1,null,0,0],
+ ['0-2','Personnel','Lave-mains équipés : savon, papier, eau chaude',1,null,1,1],
+ ['0-3','Personnel','Aucune personne malade ni plaie non protégée au poste',1,null,1,0],
+ ['1-1','Stockage froid et sec','Aucun produit à DLC dépassée',1,null,1,0],
+ ['1-2','Stockage froid et sec','Produits entamés étiquetés avec date d\'ouverture',1,null,1,1],
+ ['1-3','Stockage froid et sec','Produits couverts, cru séparé du cuit',1,null,1,1],
+ ['1-4','Stockage froid et sec','Rien de posé au sol',0,null,0,0],
+ ['2-0','Préparation et cuisson','Planches et couteaux séparés cru / cuit',1,null,0,0],
+ ['2-1','Préparation et cuisson','Cuisson test des moules avant le service',1,{min:90,max:null,u:'°C',sec:90},1,1],
+ ['2-2','Préparation et cuisson','Refroidissements suivis et terminés en moins de 2 h',1,null,0,1],
+ ['2-3','Préparation et cuisson','Décongélation au froid, jamais à température ambiante',1,null,0,0],
+ ['3-0','Friture et allergènes','Huile sous 25 % de composés polaires',1,null,0,1],
+ ['3-1','Friture et allergènes','Friteuse F4 réservée aux allergènes',1,null,0,1],
+ ['3-2','Friture et allergènes','Information allergènes disponible pour les clients',1,null,0,0],
+ ['3-3','Friture et allergènes','Huile usagée stockée et collectée correctement',0,null,0,0],
+ ['4-0','Nettoyage et locaux','Plans de travail et matériel propres',1,null,1,1],
+ ['4-1','Nettoyage et locaux','Sols, murs et évacuations propres',0,null,1,0],
+ ['4-2','Nettoyage et locaux','Plan de nettoyage affiché et signé',0,null,0,0],
+ ['4-3','Nettoyage et locaux','Produits d\'entretien étiquetés, loin des aliments',1,null,0,0],
+ ['5-0','Déchets, nuisibles, documents','Poubelles fermées et vidées',0,null,0,1],
+ ['5-1','Déchets, nuisibles, documents','Aucune trace de nuisibles',1,null,1,0],
+ ['5-2','Déchets, nuisibles, documents','Étiquettes des moules conservées',1,null,0,0],
+ ['5-3','Déchets, nuisibles, documents','Relevés et plan HACCP à jour',0,null,0,0]
+].map(([k,s,l,c,m,ma,so])=>({k,s,l,c,m,Matin:!!ma,Soir:!!so,...(k==='2-1'?{cuisson:true}:{})}));
+const REP={C:['Conforme',1],P:['Partiel',.5],N:['Non conforme',0],S:['Sans objet',null]};
+const MOM={Matin:['☀️','Tour de contrôle matin'],Soir:['🌙','Tour de contrôle soir']};
+const ses=s=>({Ouverture:'Matin',Fermeture:'Soir'}[s]||s); // anciens noms des relevés
+const hTxt=h=>{ const [a,b]=h.split(':'); return +a+'h'+(b==='00'?'':b); };
+let _cfgLu=false, _cfgT=null, _aud=null, _retourTour=null, _sauteRendu=false, _tempsJour=null;
+async function chargerTour(){ let s=null; try{ s=await window._getDoc(window._doc('config','tour')); }catch(e){}
+  if(s&&s.exists()) _cfgT=s.data(); else if(s||!_cfgT) _cfgT={hM:'10:30',hS:'18:30',midi:true,pts:JSON.parse(JSON.stringify(TOUR_DEPART))};
+  _cfgLu=!!s; if(s&&!s.exists()&&isAdmin()) try{ await window._setDoc(window._doc('config','tour'),_cfgT); }catch(e){}
+  SESSIONS_HEURES.length=0; const a=(n,h)=>SESSIONS_HEURES.push({session:n,heure:+h.slice(0,2),minute:+h.slice(3)}); a('Matin',_cfgT.hM); if(_cfgT.midi) a('Midi','15:00'); a('Soir',_cfgT.hS); document.querySelectorAll('.hlim').forEach(e=>e.textContent=heuresTxt()); }
+const heuresTxt=()=>{ const h=SESSIONS_HEURES.map(s=>s.heure+'h'+(s.minute?String(s.minute).padStart(2,'0'):'')); return h.length>1?h.slice(0,-1).join(', ')+' et '+h.at(-1):h[0]; };
+const sauverTour=m=>!_cfgLu?(showToast('⚠ Pas de réseau : réglage non enregistré'),Promise.resolve()):ecrire(()=>window._setDoc(window._doc('config','tour'),_cfgT),m);
+const actifs=m=>{ const L=_cfgT.pts.filter(p=>p[m]), th=[...new Set(_cfgT.pts.map(p=>p.s))]; return th.flatMap(t=>L.filter(p=>p.s===t)); };
+function bilan(pts){ let g=0,m=0,nbN=0,nbP=0,crit=0; const th={}; pts.forEach(p=>{ const t=th[p.s]??=[0,0]; if(p.r==='S') return; const w=p.c?2:1, v=w*REP[p.r][1]; g+=v; m+=w; t[0]+=v; t[1]+=w; if(p.r==='N'){ nbN++; if(p.c) crit++; } if(p.r==='P') nbP++; }); return {score:m?Math.round(g/m*100):100,detail:Object.entries(th).map(([n,t])=>({n,pct:t[1]?Math.round(t[0]/t[1]*100):null})),nbN,nbP,crit}; }
+const cls=s=>s>=85?'g-ok':s>=70?'g-warn':'g-nc';
+const clsA=a=>a.crit?(a.score<70?'g-nc':'g-warn'):cls(a.score);
+const barres=d=>'<div class="brs">'+d.map(x=>`<div><span>${X(x.n)}</span><span>${x.pct==null?'—':x.pct+' %'}</span><i><b class="${cls(x.pct??100)}" style="width:${x.pct??0}%"></b></i></div>`).join('')+'</div>';
+const refBr=m=>window._doc('config','tour_brouillon_'+m);
+async function brouillon(m){ let l=null,b=null; try{ l=JSON.parse(localStorage.getItem('haccp_tour_'+m)); }catch(e){} try{ const s=await window._getDoc(refBr(m)); b=s.exists()?s.data():null; }catch(e){} const ok=x=>x&&x.date===TODAY; if(ok(l)&&ok(b)) return (b.maj||0)>(l.maj||0)?b:l; return ok(l)?l:ok(b)?b:null; }
+async function sauverBrouillon(){ if(!_aud) return; _aud.maj=Date.now(); try{ localStorage.setItem('haccp_tour_'+_aud.moment,JSON.stringify(_aud)); }catch(e){} try{ await window._setDoc(refBr(_aud.moment),JSON.parse(JSON.stringify(_aud))); }catch(e){} }
+async function sessionsFaites(){ if(!_cfgT) await chargerTour(); await chargerSaison(); if(!ouvert(TODAY)) return SESSIONS_HEURES.map(s=>s.session); const r=await lire('haccp_records',window._where('date','==',TODAY)); return SESSIONS_HEURES.map(s=>s.session).filter(s=>s==='Midi'?r.some(x=>x.type==='temps'&&x.session==='Midi'):r.some(x=>x.type==='tour'&&x.moment===s)); }
+
+// Les deux grosses tuiles (accueil + page Tour)
+async function dessinerTours(id,r){ const du=r.filter(x=>x.date===TODAY), h=timeNow(); let o='';
+  for(const m of ['Matin','Soir']){ const f=du.find(x=>x.type==='tour'&&x.moment===m), b=!f&&await brouillon(m), lim=m==='Matin'?_cfgT.hM:_cfgT.hS, ret=!f&&h>lim&&ouvert(TODAY), n=b?Object.keys(b.rep).length:0;
+    o+=`<button class="tour ${f?clsA(f):ret?'g-nc':''}" onclick="ouvrirTour('${m}')"><span class="t-ic">${MOM[m][0]}</span><span class="ct-b"><b>${MOM[m][1]}</b><small>${f?`Fait à ${f.time} par ${X(f.agent)}`:b?`En cours, ${n} point${n>1?'s':''} rempli${n>1?'s':''}`:ret?`Pas fait, prévu avant ${hTxt(lim)}`:`À faire avant ${hTxt(lim)}`}</small></span><span class="t-et">${f?f.score+' %':b?'Reprendre':'Faire'}</span></button>`; }
+  $i(id).innerHTML=o; }
+async function renderTour(){ await chargerTour(); await chargerSaison(); const r=await lireRecs(), act=(await lireGenre('action')).sort((a,c)=>a.fait-c.fait||a.ech.localeCompare(c.ech));
+  $i('au-form').innerHTML=''; $i('au-home').style.display=''; _aud=null; await dessinerTours('tours-page',r); $i('tour-reg').style.display=isAdmin()?'':'none'; await bandeauCuisson('cuis-page');
+  const mi=r.find(x=>x.date===TODAY&&x.type==='temps'&&x.session==='Midi'); $i('tour-midi').innerHTML=_cfgT.midi?`<button class="ct-row" onclick="releverTemps('Midi')"><span class="ct-ic">🌡️</span><span class="ct-b"><b>Relevé de températures du midi</b><small>${mi?'Fait à '+mi.time:'À faire avant 15h'}</small></span><span class="status-pill ${mi?'pill-ok':'pill-warn'}">${mi?'Fait':'À faire'}</span></button>`:'';
+  const li=act.filter(a=>!a.fait||a.faitLe>=jPlus(TODAY,-7));
+  $i('au-actions').innerHTML=li.map(a=>{ const ret=!a.fait&&a.ech<TODAY; return `<div class="act ${a.fait?'fait':''}"><div class="act-b"><b>${X(a.quoi)}</b><small>${X(a.point)}</small><small>${X(a.qui||'Responsable à définir')} · ${a.fait?'fait le '+frJ(a.faitLe):'pour le '+frJ(a.ech)}</small></div>${a.fait?'<span class="status-pill pill-ok">Fait</span>':`<div class="act-d"><span class="status-pill ${ret?'pill-nc':'pill-warn'}">${ret?'En retard':'À faire'}</span><button class="role-toggle" onclick="actionFaite('${X(a._id)}')">C'est fait</button></div>`}</div>`; }).join('')||'<div class="empty-state">Aucune action</div>';
+  _toursVus=r.filter(x=>x.type==='tour'&&x.date<TODAY).sort((a,c)=>(c.date+c.time).localeCompare(a.date+a.time)).slice(0,10);
+  $i('au-passes').innerHTML=_toursVus.map((t,i)=>`<button class="ct-row" onclick="voirTour(_toursVus[${i}])"><span class="ct-ic">${MOM[t.moment][0]}</span><span class="ct-b"><b>${frJ(t.date)}, ${t.moment.toLowerCase()}</b><small>${X(t.agent)} à ${t.time}${t.retard?', en retard':''}${t.nbN?` · ${t.nbN} non conforme${t.nbN>1?'s':''}`:''}</small></span><b class="${clsA(t)}">${t.score} %</b></button>`).join('')||'<div class="card"><div class="empty-state">Aucun tour pour l\'instant</div></div>'; }
+let _toursVus=[];
+function voirTour(t){ _filteredRecs=[t]; openDetail(0); }
+async function ouvrirTour(m){ if(!_cfgT) await chargerTour();
+  const f=(await lire('haccp_records',window._where('date','==',TODAY))).find(x=>x.type==='tour'&&x.moment===m); if(f) return voirTour(f);
+  if(!isManager()){ showToast('Le tour de contrôle est fait par le manager'); return; }
+  _sauteRendu=true; goTo('tour'); _aud=await brouillon(m)||{moment:m,date:TODAY,rep:{},notes:{},mes:{}};
+  const t=(await lire('haccp_records',window._where('date','==',TODAY))).filter(x=>x.type==='temps'&&ses(x.session)===m).sort((a,b)=>b.time.localeCompare(a.time))[0]; _tempsJour=t||null; if(_aud.rep['2-1']&&!_aud.cuis&&ptDe('2-1')?.cuisson) delete _aud.rep['2-1']; dessinerTour(); scrollTo(0,0); }
+
+// Températures imbriquées : on part sur la page, on enregistre, on revient dans le tour
+function releverTemps(s){ goTo('temps'); _retourTour=s; const e=$i('t-session'); e.value=s; e.disabled=true; $i('t-tour').style.display=''; $i('t-tour').textContent=s==='Midi'?'Relevé du midi':MOM[s][1]+' : relève tous les appareils, puis tu reviendras au tour.'; }
+const _saveTempsAvant=saveTemps;
+window.saveTemps=async function(){ const vide=_appareils.filter(a=>nb($i('tv-'+a.id)?.value??'')==null);
+  if(vide.length===_appareils.length){ showToast('Saisis les températures'); return; }
+  if(_retourTour&&vide.length){ const n=vide.map(a=>a.nom).join(', '); if(!await dlgConfirm(`Pas de température pour : ${n}.\n\nConfirmer seulement si l'appareil est à l'arrêt.`)) return; const o=$i('t-obs'); o.value=(o.value?o.value+' / ':'')+'À l\'arrêt : '+n; }
+  await _saveTempsAvant(); };
+
+const ptDe=k=>_cfgT.pts.find(p=>p.k===k);
+function dessinerTour(){ const m=_aud.moment, L=actifs(m), T=_tempsJour; let th='';
+  $i('au-home').style.display='none';
+  const hors=T?(T.appareils||[]).filter(a=>T.releves?.[a.id]!=null&&(T.releves[a.id]<a.tmin||T.releves[a.id]>a.tmax)):[];
+  $i('au-form').innerHTML=`<div class="au-fix"><div><b>${MOM[m][0]} ${MOM[m][1]}</b><div class="card-sub"><span id="au-n"></span>, les ★ comptent double</div></div><div id="au-s" class="au-mini"></div></div>
+  <div class="section-label">Températures</div><div class="card tps ${T?(T.hasNC?'nc':'ok'):''}" data-k="temps"><div class="au-l"><span>★</span> Températures des frigos et congélateurs</div>${T?`<div class="tps-l">${(T.appareils||[]).map(a=>`<span class="${hors.includes(a)?'g-nc':''}">${X(a.nom)} <b>${T.releves?.[a.id]!=null?nbTxt(T.releves[a.id])+' °C':'arrêt'}</b></span>`).join('')}</div><div class="card-sub" style="margin:8px 0 10px">Relevé à ${T.time} par ${X(T.agent)}. ${T.hasNC?'Au moins un appareil est non conforme.':hors.length?'Écart léger, à surveiller.':'Tout est conforme.'}</div><button class="btn btn-teal" onclick="releverTemps('${m}')">Refaire le relevé</button>`:`<div class="card-sub" style="margin-bottom:10px">Obligatoire : le tour ne peut pas être terminé sans ce relevé.</div><button class="btn btn-blue" onclick="releverTemps('${m}')">🌡️ Relever les températures</button>`}</div>`
+  +L.map(p=>{ const t=p.s!==th?`<div class="section-label">${X(th=p.s)}</div>`:'', k=p.k, r=_aud.rep[k]; if(p.cuisson) return t+carteCuisson(p); return t+`<div class="card au-q" data-k="${X(k)}"><div class="au-l" id="q${X(k)}">${p.c?'<span title="Point critique">★</span> ':''}${X(p.l)}</div>${p.m?`<div class="au-mes"><label for="m${X(k)}">Mesure lue</label><div><input id="m${X(k)}" type="text" inputmode="decimal" value="${_aud.mes[k]!=null?nbTxt(_aud.mes[k]):''}" oninput="mesurer(this,'${X(k)}')"><span>${X(p.m.u)}</span></div><small id="i${X(k)}"></small></div>`:''}<div class="type-seg" role="group" aria-labelledby="q${X(k)}">${Object.entries(REP).map(([q,v])=>`<button type="button" class="r${q} ${r===q?'active':''}" onclick="repondre(this,'${X(k)}','${q}')">${v[0]}</button>`).join('')}</div><div class="au-note" ${'NP'.includes(r||'x')?'':'style="display:none"'}><input type="text" aria-label="Remarque" placeholder="Ce que tu as constaté" value="${X(_aud.notes[k]||'')}" onchange="_aud.notes['${X(k)}']=this.value;sauverBrouillon()"></div></div>`; }).join('')
+  +`<button class="btn btn-blue" onclick="finTour()">Terminer le tour</button><button class="m-lien" onclick="pauseTour()">Mettre en pause, je reprendrai plus tard</button>`;
+  dessinerCuisson(); majTour(); L.filter(p=>p.m).forEach(p=>infoMes(p.k)); }
+async function pauseTour(){ await sauverBrouillon(); goTo('home'); }
+function ptsRemplis(){ const L=actifs(_aud.moment).filter(p=>_aud.rep[p.k]).map(p=>({s:p.s,l:p.l,c:p.c,u:p.m?.u||'',r:_aud.rep[p.k],k:p.k,note:_aud.notes[p.k]||'',t:_aud.mes[p.k]??null,...(p.cuisson&&_aud.cuis?{cuis:{min:_aud.rep[p.k]==='C'?_aud.cuis.tot:null,essais:_aud.cuis.essais}}:{}),min:p.m?.min??null,max:p.m?.max??null})); if(_tempsJour) L.unshift({s:'Températures',l:'Températures des frigos et congélateurs',c:1,u:'',r:_tempsJour.hasNC?'N':'C',k:'temps',note:'',t:null}); return L; }
+function majTour(){ const L=ptsRemplis(), t=actifs(_aud.moment).length+1, b=bilan(L); $i('au-n').textContent=`${L.length} sur ${t}`; $i('au-s').textContent=L.length?b.score+' %':'—'; $i('au-s').className='au-mini '+(L.length?clsA(b):''); }
+const dedans=(M,t)=>(M.min==null||t>=M.min)&&(M.max==null||t<=M.max);
+const limTxt=M=>M.sec?`${nbTxt(M.min)} ${M.u} à cœur tenus ${M.sec} secondes`:M.min!=null&&M.max!=null?`entre ${nbTxt(M.min)} et ${nbTxt(M.max)} ${M.u}`:M.min!=null?`${nbTxt(M.min)} ${M.u} minimum`:`${nbTxt(M.max)} ${M.u} maximum`;
+function mesurer(i,k){ const M=ptDe(k).m, t=nb(i.value), q=i.closest('.au-q'); if(t!=null&&Math.abs(t)<1000){ _aud.mes[k]=t; const c=dedans(M,t)?'C':'N'; repondre(q.querySelector('.r'+c),k,c); } else { delete _aud.mes[k]; delete _aud.rep[k]; q.querySelectorAll('.type-seg button').forEach(x=>x.classList.remove('active')); majTour(); sauverBrouillon(); } infoMes(k); }
+function infoMes(k){ const e=$i('i'+k); if(!e) return; const M=ptDe(k).m, t=_aud.mes[k]; e.className=t==null?'':dedans(M,t)?'g-ok':'g-nc'; e.textContent=t==null?'Limite : '+limTxt(M):dedans(M,t)?'Mesure conforme':`Hors limite (${limTxt(M)})`; }
+function repondre(b,k,r){ const M=ptDe(k).m, t=_aud.mes[k];
+  if(M&&r!=='S'&&t==null){ showToast('Saisis d\'abord la mesure'); $i('m'+k).focus(); return; }
+  if(M&&'CP'.includes(r)&&!dedans(M,t)){ showToast('Mesure hors limite : le point est non conforme'); return; }
+  if(M&&r==='S'){ delete _aud.mes[k]; $i('m'+k).value=''; infoMes(k); }
+  _aud.rep[k]=r; [...b.parentNode.children].forEach(x=>x.classList.toggle('active',x===b)); b.closest('.au-q').querySelector('.au-note').style.display='NP'.includes(r)?'':'none'; majTour(); sauverBrouillon(); }
+async function finTour(){ const va=k=>document.querySelector(`#au-form [data-k="${k}"]`).scrollIntoView({block:'center',behavior:'smooth'});
+  if(!_tempsJour){ showToast('Relève d\'abord les températures'); return va('temps'); }
+  const m=actifs(_aud.moment).find(p=>!_aud.rep[p.k]||(p.m&&!p.cuisson&&_aud.rep[p.k]!=='S'&&_aud.mes[p.k]==null)); if(m){ showToast('Il reste des points sans réponse'); return va(m.k); }
+  await sauverBrouillon(); const L=ptsRemplis(), b=bilan(L), pb=L.filter(p=>'NP'.includes(p.r)); if(!pb.length) return enregTour();
+  const ouv=(await lireGenre('action')).filter(a=>!a.fait);
+  $i('au-form').innerHTML=`<div class="card"><div class="au-res"><div class="au-sc ${clsA(b)}">${b.score}<small>%</small></div><div><div class="card-title">${pb.length} point${pb.length>1?'s':''} à corriger</div><div class="card-sub">Dis qui corrige quoi, et pour quand. Laisse vide si c'est déjà réglé.</div></div></div></div>`+pb.map(p=>{ const d=ouv.find(a=>a.point===p.l); return `<div class="card act-ed" data-k="${X(p.k)}"><div class="au-l">${p.c?'★ ':''}${X(p.l)} <span class="status-pill ${p.r==='N'?'pill-nc':'pill-warn'}">${REP[p.r][0]}${p.t!=null?' : '+nbTxt(p.t)+' '+X(p.u):''}</span></div>${d?`<div class="m-info">Action déjà ouverte : ${X(d.quoi)} (${X(d.qui||'sans responsable')}, pour le ${frJ(d.ech)})</div>`:''}<div class="field"><label>À faire<input class="a-q" type="text" value="${d?'':X(p.note)}" placeholder="Action corrective"></label></div><div class="grid2"><div class="field"><label>Responsable<input class="a-r" type="text" placeholder="Prénom"></label></div><div class="field"><label>Pour le<input class="a-d" type="date" value="${jPlus(TODAY,p.c&&p.r==='N'?0:3)}"></label></div></div></div>`; }).join('')+`<button class="btn btn-blue" onclick="enregTour(this)">Enregistrer le tour</button><button class="m-lien" onclick="dessinerTour()">Revenir aux questions</button>`; scrollTo(0,0); }
+async function enregTour(bt){ const L=ptsRemplis(), b=bilan(L), ac=[...document.querySelectorAll('.act-ed')].map(e=>({point:L.find(p=>p.k===e.dataset.k).l,quoi:e.querySelector('.a-q').value.trim(),qui:e.querySelector('.a-r').value.trim(),ech:e.querySelector('.a-d').value})).filter(a=>a.quoi); if(ac.some(a=>!a.ech)){ showToast('Une action n\'a pas de date'); return; } if(bt) bt.disabled=true; const m=_aud.moment;
+  try{ await ecrire(async()=>{ const r=await window._addDoc(window._col('haccp_records'),{...base(),type:'tour',moment:m,agent:window._prenom||'N/A',pts:L,...b,retard:timeNow()>(m==='Matin'?_cfgT.hM:_cfgT.hS),hasNC:b.score<80||b.crit>0}); for(const a of ac) await window._addDoc(window._col('config'),{genre:'action',...a,tour:r?.id||null,fait:false,cree:TODAY}); try{ localStorage.removeItem('haccp_tour_'+m); }catch(e){} await window._deleteDoc(refBr(m)); },`✓ ${MOM[m][1]} enregistré : ${b.score} %`); _aud=null; goTo('home'); }catch(e){ if(bt) bt.disabled=false; } }
+async function actionFaite(id){ await ecrire(()=>window._setDoc(window._doc('config',id),{fait:true,faitLe:TODAY,par:window._prenom||''},{merge:true}),'✓ Action terminée'); renderTour(); }
+
+// ── CUISSON TEST DES MOULES : avant chaque service, 90 °C à cœur tenus 90 s ──
+const CUIS_L='Cuisson test des moules avant le service';
+const minTxt=x=>{ const s=Math.round(x*60), a=Math.floor(s/60), b=s%60; return a+' min'+(b?' '+String(b).padStart(2,'0'):''); };
+const cuis=()=>_aud.cuis??={essais:[],etape:1,min:'',t:null};
+function carteCuisson(p){ return `<div class="card au-q" data-k="${X(p.k)}"><div class="au-l"><span title="Point critique">★</span> ${X(p.l)}</div><div id="cuis"></div></div>`; }
+function dessinerCuisson(){ const z=$i('cuis'); if(!z) return; const p=ptDe('2-1'), M=p.m, c=cuis(), r=_aud.rep['2-1'];
+  const es=c.essais.length?`<div class="cu-es">${c.essais.map((e,i)=>`<div><span>Essai ${i+1} : ${minTxt(e.min)}, ${nbTxt(e.t)} °C</span><b class="${e.ok?'g-ok':'g-nc'}">${e.ok?'Validé':X(e.pb)}</b></div>`).join('')}</div>`:'';
+  let h='';
+  if(r==='C') h=`<div class="cu-ok g-ok">Cuisson validée<b>${minTxt(c.tot)}</b></div><div class="card-sub">${minTxt(c.min)} pour monter à ${nbTxt(M.min)} °C, plus les ${M.sec} secondes à tenir. C'est le minimum pour tout le service, avec des bacs aussi remplis que celui du test.</div>`;
+  else if(r==='N') h=`<div class="cu-ok g-nc">Pas de moules au service<b>Test non validé</b></div><div class="card-sub">Lot écarté. Vérifie le cuiseur vapeur, puis refais un test.</div>`;
+  else if(c.etape===2) h=`<div class="cu-t"><b id="cu-ch">—</b><span id="cu-tx"></span></div><div id="cu-fin" style="display:none"><div class="au-mes"><label for="cu-b">Température la plus basse pendant les ${M.sec} secondes</label><div><input id="cu-b" type="text" inputmode="decimal"><span>°C</span></div></div><div class="au-mes"><label>Les coquilles sont-elles ouvertes ?</label><div class="type-seg" style="margin:0;width:100%"><button type="button" onclick="coqu(1)" id="cu-o">Oui</button><button type="button" onclick="coqu(0)" id="cu-n">Non</button></div></div><button class="btn btn-blue" onclick="finCuisson()">Valider le test</button></div><button class="m-lien" onclick="cuis().etape=1;dessinerCuisson();sauverBrouillon()">Recommencer la mesure</button>`;
+  else h=`<div class="card-sub" style="margin-bottom:12px">Cuis un bac rempli comme au service. Place la sonde au centre du bac, dans la chair d'une moule.</div><div class="cu-2"><div class="au-mes"><label for="cu-m">Cuit depuis</label><div><input id="cu-m" type="text" inputmode="decimal" value="${c.min===''?'':nbTxt(c.min)}" onchange="cuis().min=nb(this.value)??'';sauverBrouillon()"><span>min</span></div></div><div class="au-mes"><label for="cu-c">Température à cœur</label><div><input id="cu-c" type="text" inputmode="decimal"><span>°C</span></div></div></div><button class="btn btn-blue" onclick="mesureCuisson()">Valider la température</button>`;
+  z.innerHTML=es+h+(r?`<button class="m-lien" onclick="refaireCuisson()">Refaire le test</button>`:c.essais.length?`<button class="m-lien" style="color:var(--red)" onclick="echecCuisson()">Impossible d'atteindre ${nbTxt(M.min)} °C, j'écarte le lot</button>`:''); tickCuisson(); }
+function rateCuisson(t,pb){ const c=cuis(), m=c.min; c.essais.push({min:m,t,ok:false,pb}); c.min=Math.round((m+1)*10)/10; c.etape=1; dessinerCuisson(); sauverBrouillon(); showToast(`${pb} : prolonge la cuisson, puis remesure`,4000); }
+function mesureCuisson(){ const c=cuis(), M=ptDe('2-1').m, m=nb($i('cu-m').value), t=nb($i('cu-c').value); if(m==null||m<=0||m>60){ showToast('Indique le temps de cuisson en minutes'); return; } if(t==null||t<0||t>120){ showToast('Indique la température à cœur'); return; } c.min=m; if(t<M.min) return rateCuisson(t,'Sous '+nbTxt(M.min)+' °C'); c.t=t; c.etape=2; c.deb=Date.now(); delete c.coq; dessinerCuisson(); sauverBrouillon(); }
+function tickCuisson(){ const e=$i('cu-ch'); if(!e||!_aud) return; const s=ptDe('2-1').m.sec, r=Math.max(0,Math.ceil(s-(Date.now()-cuis().deb)/1000)); e.textContent=r?r+' s':'Terminé'; $i('cu-tx').textContent=r?'Laisse cuire, sonde en place, et surveille la température.':'Note la température la plus basse que tu as vue.'; $i('cu-fin').style.display=r?'none':''; }
+setInterval(tickCuisson,500);
+function coqu(v){ cuis().coq=v; $i('cu-o').classList.toggle('active',v===1); $i('cu-n').classList.toggle('active',v===0); }
+async function noterCuisson(ok){ const c=cuis(); await ecrire(()=>window._setDoc(window._doc('config','cuisson'),{date:TODAY,moment:_aud.moment,ok,min:ok?c.tot:null,t:ok?c.bas:null,heure:timeNow()})); }
+async function finCuisson(){ const c=cuis(), M=ptDe('2-1').m, t=nb($i('cu-b').value); if(t==null||t<0||t>120){ showToast('Indique la température la plus basse'); return; } if(c.coq==null){ showToast('Réponds pour les coquilles'); return; } if(t<M.min) return rateCuisson(t,`Pas tenu ${M.sec} s`); if(!c.coq) return rateCuisson(t,'Coquilles fermées');
+  c.bas=t; c.tot=c.min+M.sec/60; c.essais.push({min:c.min,t,ok:true}); _aud.rep['2-1']='C'; _aud.mes['2-1']=t; dessinerCuisson(); majTour(); await sauverBrouillon(); await noterCuisson(true); showToast(`✓ Cuisson validée : ${minTxt(c.tot)}`); }
+async function echecCuisson(){ if(!await dlgConfirm('Écarter le lot ?\n\nLe test sera non conforme et l\'accueil affichera « Pas de moules au service ».')) return; const c=cuis(); _aud.rep['2-1']='N'; _aud.mes['2-1']=c.essais.at(-1)?.t??null; _aud.notes['2-1']='Lot écarté, vérifier le cuiseur vapeur'; dessinerCuisson(); majTour(); await sauverBrouillon(); await noterCuisson(false); }
+async function refaireCuisson(){ const c=cuis(); c.etape=1; delete _aud.rep['2-1']; delete _aud.mes['2-1']; delete _aud.notes['2-1']; dessinerCuisson(); majTour(); await sauverBrouillon(); await window._deleteDoc(window._doc('config','cuisson')); }
+async function bandeauCuisson(id){ const e=$i(id), p=_cfgT.pts.find(x=>x.k==='2-1'); if(!p?.cuisson||(!p.Matin&&!p.Soir)){ e.innerHTML=''; return; } const s=await window._getDoc(window._doc('config','cuisson')), d=s.exists()&&s.data().date===TODAY?s.data():null; if(!d&&!ouvert(TODAY)){ e.innerHTML=''; return; } const ap=timeNow()>='15:00', m=ap&&p.Soir?'Soir':p.Matin?'Matin':'Soir';
+  const vieux=d&&d.ok&&d.moment==='Matin'&&m==='Soir', [c,t,x]=!d?['nc','Pas de moules avant la cuisson test','À faire dans le tour du '+m.toLowerCase()]:!d.ok?['nc','Pas de moules au service',`Cuisson test non validée à ${d.heure}`]:vieux?['warn','Refaire la cuisson test avant ce soir',`Test du matin : ${minTxt(d.min)}`]:['ok',`Cuire au moins ${minTxt(d.min)}`,`Test validé à ${d.heure}, ${nbTxt(d.t)} °C à cœur`];
+  e.innerHTML=`<button class="cyc-ban ${c}" onclick="ouvrirTour('${m}')"><span>🦪 <b>${t}</b><br>${x}</span><span>Tour →</span></button>`; }
+
+// Réglage des tours (gérant)
+let _pt=null;
+async function renderTourCfg(){ await chargerTour(); if(!isAdmin()){ goTo('tour'); return; } _pt=null; $i('tc-edit').innerHTML=''; $i('tc-hm').value=_cfgT.hM; $i('tc-hs').value=_cfgT.hS; $i('tc-midi').classList.toggle('active',_cfgT.midi); $i('tc-midi').textContent=_cfgT.midi?'Oui':'Non'; listeCfg(); }
+function listeCfg(){ ['Matin','Soir'].forEach(m=>$i('tc-n'+m).textContent=actifs(m).length+1);
+  $i('tc-list').innerHTML=[...new Set(_cfgT.pts.map(p=>p.s))].map(t=>`<div class="section-label">${X(t)}</div><div class="card">`+_cfgT.pts.filter(p=>p.s===t).map(p=>`<div class="tc-l"><button class="tc-nom" onclick="editerPoint('${X(p.k)}')">${p.c?'<i>★</i> ':''}${X(p.l)}${p.m?`<small>Mesure : ${X(limTxt(p.m))}</small>`:''}</button><span class="tc-ch">${['Matin','Soir'].map(m=>`<button class="cat-chip ${p[m]?'active':''}" aria-pressed="${!!p[m]}" aria-label="${m} : ${X(p.l)}" onclick="togPoint('${X(p.k)}','${m}')">${m}</button>`).join('')}</span></div>`).join('')+'</div>').join(''); }
+async function togPoint(k,m){ const p=ptDe(k); p[m]=!p[m]; listeCfg(); await sauverTour(); }
+async function reglerHeure(){ const a=$i('tc-hm').value, b=$i('tc-hs').value; if(!a||!b||a>=b){ showToast('L\'heure du matin doit être avant celle du soir'); return; } _cfgT.hM=a; _cfgT.hS=b; await sauverTour('✓ Heures limites enregistrées'); await chargerTour(); }
+async function togMidi(){ _cfgT.midi=!_cfgT.midi; await sauverTour(_cfgT.midi?'Relevé du midi demandé':'Relevé du midi retiré'); renderTourCfg(); }
+function editerPoint(k){ const th=[...new Set(_cfgT.pts.map(p=>p.s))]; _pt=k?JSON.parse(JSON.stringify(ptDe(k))):{s:th[0]||'Autre',l:'',c:0,m:null,Matin:true,Soir:true}; const p=_pt;
+  $i('tc-edit').innerHTML=`<div class="card"><div class="card-title" style="margin-bottom:12px">${k?'Modifier le point':'Nouveau point'}</div><div class="field"><label for="pe-l">Ce que le manager doit vérifier</label><textarea id="pe-l" placeholder="Ex : terrasse propre et tables dressées">${X(p.l)}</textarea></div>
+  <div class="field"><label for="pe-s">Thème (choisis ou écris-en un nouveau)</label><input id="pe-s" type="text" list="pe-th" value="${X(p.s)}"><datalist id="pe-th">${th.map(t=>`<option value="${X(t)}">`).join('')}</datalist></div>
+  ${p.cuisson?`<div class="grid2"><div class="field"><label for="pe-cm">Température minimum (°C)</label><input id="pe-cm" type="text" value="${nbTxt(p.m.min)}"></div><div class="field"><label for="pe-cs">À tenir (secondes)</label><input id="pe-cs" type="text" value="${p.m.sec}"></div></div>`:''}<div class="field" ${p.cuisson?'style="display:none"':''}><label for="pe-t">Type de réponse</label><select id="pe-t" onchange="document.getElementById('pe-m').style.display=this.value==='m'?'':'none'"><option value="c">Conforme / Non conforme</option><option value="m" ${p.m?'selected':''}>Mesure à saisir (température…)</option></select></div>
+  <div id="pe-m" class="ed-nb" style="margin:0 0 12px;${p.m&&!p.cuisson?'':'display:none'}"><input id="pe-mi" type="text" inputmode="text" placeholder="Min" aria-label="Minimum" value="${p.m?.min??''}"><input id="pe-ma" type="text" placeholder="Max" aria-label="Maximum" value="${p.m?.max??''}"><input id="pe-u" type="text" placeholder="Unité" aria-label="Unité" value="${X(p.m?.u||'°C')}"></div>
+  <label class="pe-c"><input type="checkbox" id="pe-c" ${p.c?'checked':''}> ★ Point critique (compte double)</label>
+  <div class="m-duo" style="margin-top:14px"><button class="btn btn-teal" onclick="renderTourCfg()">Annuler</button><button class="btn btn-blue" onclick="enregPoint()">Enregistrer</button></div>${k?`<button class="m-lien" style="color:var(--red)" onclick="supprPoint('${X(k)}')">Supprimer ce point</button>`:''}</div>`; $i('tc-edit').scrollIntoView({block:'start'}); }
+async function enregPoint(){ const p=_pt; p.l=$i('pe-l').value.trim(); p.s=$i('pe-s').value.trim()||'Autre'; p.c=$i('pe-c').checked?1:0; if(!p.l){ showToast('Écris ce qu\'il faut vérifier'); return; }
+  if(p.cuisson){ const a=nb($i('pe-cm').value), b=nb($i('pe-cs').value); if(a==null||a<63||a>100||b==null||b<1||b>600){ showToast('Vérifie la température (63 à 100) et la durée (1 à 600 s)'); return; } p.m.min=a; p.m.sec=Math.round(b); }
+  else if($i('pe-t').value==='m'){ const a=nb($i('pe-mi').value), b=nb($i('pe-ma').value); if((a==null&&b==null)||(a!=null&&b!=null&&a>b)){ showToast('Indique au moins une limite, min ou max'); return; } p.m={min:a,max:b,u:$i('pe-u').value.trim()}; } else p.m=null;
+  if(p.k) _cfgT.pts=_cfgT.pts.map(x=>x.k===p.k?p:x); else _cfgT.pts.push({...p,k:'p'+Date.now().toString(36)}); await sauverTour('✓ Point enregistré'); renderTourCfg(); }
+async function supprPoint(k){ if(!await dlgConfirm(`Supprimer « ${ptDe(k).l} » ?\n\nPour l'enlever seulement d'un tour, touche plutôt Matin ou Soir.`)) return; _cfgT.pts=_cfgT.pts.filter(p=>p.k!==k); await sauverTour('Point supprimé'); renderTourCfg(); }
+
+// ── 4. SCORE D'HYGIÈNE ─────────────────────────────────────────────────
+let _fermes=[], _sais={du:'',au:''};
+const enSaison=j=>!!_sais.du&&j>=_sais.du&&(!_sais.au||j<=_sais.au);
+const ouvert=j=>enSaison(j)&&!_fermes.includes(new Date(j+'T12:00').getDay());
+async function chargerSaison(){ try{ const s=await window._getDoc(window._doc('config','score')), d=s.exists()?s.data():{}; _fermes=d.fermes||[]; _sais={du:d.du||'',au:d.au||''}; }catch(e){} }
+function attendus(r,jour,fin,brut){ // contrôles attendus ce jour-là ; fin=false : journée en cours
+  if(!brut&&!enSaison(jour)) return []; const L=[], per=!brut&&!ouvert(jour);
+  const du=r.filter(x=>x.date===jour), h=new Date().getHours()*60+new Date().getMinutes();
+  if(!per) SESSIONS_HEURES.forEach(s=>{ const ok=du.some(x=>x.type==='temps'&&ses(x.session)===s.session); if(ok||fin||h>s.heure*60+s.minute) L.push({n:'Températures '+s.session.toLowerCase(),ok,p:'temps',jour}); });
+  if(!per) ['Matin','Soir'].forEach(q=>{ const ok=du.some(x=>x.type==='tour'&&x.moment===q), l=q==='Matin'?_cfgT.hM:_cfgT.hS; if(ok||fin||timeNow()>l) L.unshift({n:MOM[q][1],ok,p:'tour',jour}); });
+  const u=(n,ok,p)=>{ if(ok||fin) L.push({n,ok,p,jour}); };
+  if(!per){ u('Nettoyage',du.some(x=>x.type==='nettoyage'),'nettoyage'); u('Huile de friture',du.some(x=>x.type==='huile'),'huile');
+  _ctrls.filter(c=>c.freq==='jour'&&(c.cree||'')<=jour).forEach(c=>u(c.nom,du.some(x=>x.ctrlId===c.id),'controles')); }
+  _ctrls.filter(c=>c.freq==='semaine'||c.freq==='mois').forEach(c=>{ const d=debutPeriode(c.freq,jour), dernier=debutPeriode(c.freq,jPlus(jour,1))!==d; if(dernier&&(c.cree||'')<=d) u(c.nom,r.some(x=>x.ctrlId===c.id&&x.date>=d&&x.date<=jour),'controles'); });
+  return L; }
+function scoreAu(r,ncs,acts,jour){
+  const jours=[]; for(let i=6;i>=0;i--){ const j=jPlus(jour,-i); if(enSaison(j)) jours.push(j); } if(!jours.length) return {t:null,P:[],manq:[],ouv:[],ret:[]};
+  const att=jours.flatMap(j=>attendus(r,j,j<TODAY)), fa=att.filter(a=>a.ok).length;
+  const ouv=ncs.filter(n=>n.date<=jour&&(n.statut!=='closed'||(n.dateCloture&&n.dateCloture>jour)));
+  const mes=r.filter(x=>x.date>=jours[0]&&x.date<=jour&&['temps','reception','huile','refroid','custom'].includes(x.type)), bon=mes.filter(x=>!x.hasNC).length;
+  const ret=acts.filter(a=>(a.cree||'')<=jour&&a.ech<jour&&(!a.fait||a.faitLe>jour));
+  const P=[{n:'Contrôles faits',max:50,v:att.length?50*fa/att.length:50,d:`${fa} sur ${att.length} en 7 jours`},{n:'Non-conformités ouvertes',max:25,v:Math.max(0,25-ouv.reduce((s,n)=>s+({1:5,2:10,3:20}[n.grav]||5),0)),d:ouv.length?`${ouv.length} à clôturer`:'Aucune'},{n:'Résultats conformes',max:15,v:mes.length?15*bon/mes.length:15,d:`${bon} sur ${mes.length}`},{n:'Actions correctives à l\'heure',max:10,v:Math.max(0,10-5*ret.length),d:ret.length?`${ret.length} en retard`:'Aucun retard'}];
+  return {t:Math.round(P.reduce((s,p)=>s+p.v,0)),P,manq:att.filter(a=>!a.ok),ouv,ret}; }
+async function donneesScore(){ await chargerCtrls(); await chargerTour(); await chargerSaison(); const [r,n,a]=await Promise.all([lireRecs(),lire('haccp_records',window._where('type','==','nc')),lireGenre('action')]); return {r,n,a}; }
+const texteSaison=()=>_sais.du&&_sais.du>TODAY?`Le score démarre à l'ouverture, le ${frJ(_sais.du)}.`:_sais.du?`Restaurant fermé depuis le ${frJ(_sais.au)}.`:'Indique ta date d\'ouverture pour lancer le score et les alertes.';
+const motScore=t=>t>=85?'Maîtrisé':t>=70?'À surveiller':'À redresser';
+async function renderScore(){ const {r,n,a}=await donneesScore(), s=scoreAu(r,n,a,TODAY), v=scoreAu(r,n,a,jPlus(TODAY,-7)), e=v.t==null?null:s.t-v.t;
+  $i('sc-vide').style.display=s.t==null?'':'none'; $i('sc-plein').style.display=s.t==null?'none':''; $i('sc-cfg').style.display=isManager()?'':'none'; if(s.t==null){ $i('sc-vide').innerHTML=texteSaison(); return; }
+  $i('sc-top').innerHTML=`<div class="sc-n ${cls(s.t)}">${s.t}<small>/100</small></div><div class="sc-m">${motScore(s.t)}</div><div class="card-sub">${e==null?'Sur les 7 derniers jours':e===0?'Stable sur 7 jours':(e>0?'+':'−')+Math.abs(e)+' point'+(Math.abs(e)>1?'s':'')+' en 7 jours'}</div>`;
+  $i('sc-tr').innerHTML=Array.from({length:14},(_,i)=>{ const j=jPlus(TODAY,i-13), t=scoreAu(r,n,a,j).t; if(t==null) return ''; return `<div title="${frJ(j)} : ${t}"><span>${t}</span><i class="${cls(t)}" style="height:${t*.7}px"></i><small>${j.slice(8)}</small></div>`; }).join('');
+  $i('sc-p').innerHTML='<div class="brs">'+s.P.map(p=>`<div><span>${X(p.n)} <em>${X(p.d)}</em></span><span>${Math.round(p.v)}/${p.max}</span><i><b class="${cls(p.v/p.max*100)}" style="width:${p.v/p.max*100}%"></b></i></div>`).join('')+'</div>';
+  const L=[...s.ouv.map(x=>['nc','Non-conformité ouverte : '+x.typeNC,frJ(x.date)]),...s.ret.map(x=>['tour','Action en retard : '+x.quoi,'prévue le '+frJ(x.ech)]),...s.manq.slice().reverse().map(x=>[x.p,x.n+' non fait',frJ(x.jour)])];
+  $i('sc-l').innerHTML=L.map(([p,t,d])=>`<button class="ct-row" onclick="goTo('${p}')"><span class="ct-b"><b>${X(t)}</b><small>${d}</small></span><span style="color:var(--gold)">Voir →</span></button>`).join('')||'<div class="empty-state">Rien à corriger, bravo.</div>';
+  $i('sc-cfg').style.display=isManager()?'':'none'; }
+async function renderFermes(){ await chargerSaison(); $i('sa-du').value=_sais.du; $i('sa-au').value=_sais.au; $i('fermes').innerHTML=[1,2,3,4,5,6,0].map(j=>`<button type="button" class="cat-chip ${_fermes.includes(j)?'active':''}" aria-pressed="${_fermes.includes(j)}" onclick="togFerme(${j})">${JOURS[j]}</button>`).join(''); }
+const sauverSaison=t=>ecrire(()=>window._setDoc(window._doc('config','score'),{fermes:_fermes,du:_sais.du,au:_sais.au}),t);
+async function togFerme(j){ _fermes=_fermes.includes(j)?_fermes.filter(x=>x!==j):[..._fermes,j]; await sauverSaison('✓ Jours de fermeture enregistrés'); renderFermes(); }
+async function reglerSaison(){ const a=$i('sa-du').value, b=$i('sa-au').value; if(a&&b&&b<a){ showToast('La fermeture doit être après l\'ouverture'); return; } _sais={du:a,au:b}; await sauverSaison('✓ Saison enregistrée'); }
+
+// ── Branchements sur l'appli existante ──
+function finReleve(){ _retourTour=null; $i('t-session').disabled=false; $i('t-tour').style.display='none'; }
+const _goToAvant=window.goTo;
+window.goTo=function(p){
+  if(p==='home'&&_retourTour&&$i('page-temps').classList.contains('active')){ const t=_retourTour; finReleve(); if(t!=='Midi') return ouvrirTour(t); return window.goTo('tour'); }
+  finReleve(); _goToAvant(p); scrollTo(0,0); ({refroid:renderRefroid,controles:renderControles,ctrlcfg:renderCtrlCfg,tour:()=>{ if(_sauteRendu){ _sauteRendu=false; return; } return renderTour(); },tourcfg:renderTourCfg,score:renderScore,admin:renderFermes}[p]||(()=>{}))(); };
+const _refreshAvant=refreshHome;
+window.refreshHome=async function(){ if(!window._uid) return; await chargerTour(); await _refreshAvant(); try{
+  const {r,n,a}=await donneesScore(), s=scoreAu(r,n,a,TODAY); await dessinerTours('tours-home',r); await bandeauCuisson('cuis-home'); const j=attendus(r,TODAY,true,true), f=j.filter(x=>x.ok).length, pct=j.length?Math.round(f/j.length*100):100;
+  $i('s-pct').textContent=pct+'%'; $i('prog-bar').style.width=pct+'%';
+  $i('hs-score').innerHTML=s.t==null?`<span class="t-ic">📊</span><span class="ct-b"><b>Score d'hygiène</b><small>${texteSaison()}</small></span><span style="color:var(--gold)">→</span>`:`<span class="hs-n ${cls(s.t)}">${s.t}</span><span class="ct-b"><b>Score d'hygiène : ${motScore(s.t).toLowerCase()}</b><small>${[s.ouv.length&&s.ouv.length+' NC ouverte'+(s.ouv.length>1?'s':''),s.ret.length&&s.ret.length+' action'+(s.ret.length>1?'s':'')+' en retard',s.manq.length&&s.manq.length+' contrôle'+(s.manq.length>1?'s':'')+' manqué'+(s.manq.length>1?'s':'')].filter(Boolean).join(', ')||'Tout est à jour'}</small></span><span style="color:var(--gold)">→</span>`;
+  _cycles=await lireGenre('cycle'); bandeauCycles(); $i('ht-refroid').textContent=_cycles.length?_cycles.length+' en cours':'2 h / 1 h maximum';
+  const af=_ctrls.filter(c=>c.freq!=='libre'&&!r.some(x=>x.ctrlId===c.id&&x.date>=debutPeriode(c.freq))).length; $i('ht-ctrl').textContent=af?af+' à faire':'Tous faits';
+}catch(e){ console.error('score',e); } };
+window.renderAlertes=function(q){ const M=q.includes('Midi')&&ouvert(TODAY); $i('alertes-container').innerHTML=M?'<button class="cyc-ban nc" onclick="releverTemps(\'Midi\')"><span>🌡️ <b>Relevé du midi non fait</b><br>Températures prévues avant 15h</span><span>Faire →</span></button>':''; };
+window.renderNCList=async function(){ const el=$i('nc-list'), G={1:'🟡 Mineure',2:'🟠 Modérée',3:'🔴 Critique'}; const r=(await lire('haccp_records',window._where('type','==','nc'))).sort((a,b)=>(a.statut==='closed')-(b.statut==='closed')||(b.date+b.time).localeCompare(a.date+a.time)).slice(0,15);
+  el.innerHTML=r.map(x=>`<div class="act"><div class="act-b"><b>${X(x.typeNC)}</b><small>${X(x.desc)}</small><small>${frJ(x.date)} · ${X(x.agent)} · ${G[x.grav]||''}</small></div>${x.statut==='closed'?'<span class="status-pill pill-ok">Résolue</span>':`<div class="act-d"><span class="status-pill pill-nc">En cours</span>${isAdmin()?`<button class="role-toggle" onclick="cloreNC('${X(x._id)}')">Clôturer</button>`:''}</div>`}</div>`).join('')||'<div class="empty-state">Aucune NC enregistrée</div>'; };
+async function cloreNC(id){ const s=await window._getDoc(window._doc('haccp_records',id)), a=await dlgPrompt('Comment le problème a-t-il été réglé ?'); if(a===null) return; if(!a.trim()){ showToast('Écris ce qui a été fait pour clôturer'); return; } const av=s.data().action; await ecrire(()=>window._setDoc(window._doc('haccp_records',id),{statut:'closed',dateCloture:TODAY,cloturePar:window._prenom||'',action:(av?av+' / ':'')+a.trim()},{merge:true}),'✓ Non-conformité clôturée'); _cacheR=null; renderNCList(); }
+const _detailAvant=buildDetailRows;
+window.buildDetailRows=function(r){ const L=_detailAvant(r), add=(k,v,c='')=>v!==''&&v!=null&&L.push({k:X(k),v:X(v),cls:c});
+  if(r.type==='refroid'){ add('Opération',OPS[r.op].nom); add('Produit',r.produit); add('Quantité',r.qte); add('Départ',`${nbTxt(r.tDep)} °C à ${r.debut}`); (r.releves||[]).forEach(x=>add('Relevé à '+dureeTxt(x.min),nbTxt(x.t)+' °C')); add('T° finale',nbTxt(r.tFin)+' °C',OPS[r.op].ok(r.tFin)?'ok':'nc'); add('Durée',dureeTxt(r.duree),r.duree>OPS[r.op].max?'nc':'ok'); add('Action corrective',r.action); add('Responsable',r.agent); }
+  if(r.type==='custom'){ add('Contrôle',r.ctrlNom); r.reps.forEach(x=>add(x.l,x.v,x.ok?'ok':'nc')); add('Action corrective',r.action); add('Responsable',r.agent); }
+  if(r.type==='tour'){ add('Tour',r.moment+(r.retard?' (en retard)':'')); add('Résultat',r.score+' %',r.hasNC?'nc':'ok'); r.detail.forEach(d=>add(d.n,d.pct==null?'Sans objet':d.pct+' %')); r.pts.forEach(p=>{ const q=p.t!=null?nbTxt(p.t)+' '+p.u:''; if('NP'.includes(p.r)) add(p.l,REP[p.r][0]+(q?' : '+q:'')+(p.note?' : '+p.note:''),'nc'); else if(q) add(p.l,q,'ok'); if(p.cuis){ if(p.cuis.min) add('Temps de cuisson validé',minTxt(p.cuis.min),'ok'); (p.cuis.essais||[]).filter(e=>!e.ok).forEach((e,i)=>add('Essai '+(i+1)+' raté',`${minTxt(e.min)}, ${nbTxt(e.t)} °C, ${e.pb}`,'nc')); } }); add('Contrôlé par',r.agent); }
+  return L; };
+function lignesExport(type,g){ // colonnes communes PDF / Word
+  const st=r=>r.hasNC?'NC':'OK', c=(s,n)=>String(s||'—').slice(0,n);
+  if(type==='refroid') return {h:['Date','Début','Opération','Produit','T° départ','T° fin','Durée','Agent','Action','Statut'],w:[22,14,38,55,20,18,20,26,46,16],r:g.map(r=>[r.date,r.debut,OPS[r.op].nom,c(r.produit+(r.qte?' ('+r.qte+')':''),34),r.tDep+' °C',r.tFin+' °C',dureeTxt(r.duree),c(r.agent,14),c(r.action,28),st(r)])};
+  if(type==='custom') return {h:['Date','Heure','Contrôle','Résultats','Agent','Action','Statut'],w:[22,14,48,107,24,46,16],r:g.map(r=>[r.date,r.time,c(r.ctrlNom,30),c(r.reps.map(x=>x.l+' : '+x.v).join(' / '),80),c(r.agent,14),c(r.action,28),st(r)])};
+  return {h:['Date','Heure','Tour','Score','NC','Partiels','Mesures','Points à corriger','Par','Statut'],w:[22,14,16,16,12,18,32,107,24,16],r:g.map(r=>[r.date,r.time,r.moment,r.score+' %',r.nbN||'0',r.nbP||'0',c(r.pts.filter(p=>p.t!=null).map(p=>nbTxt(p.t)+' '+p.u+(p.cuis?.min?', '+minTxt(p.cuis.min):'')).join(' / '),24),c(r.pts.filter(p=>'NP'.includes(p.r)).map(p=>p.l).join(' / ')||'Aucun',78),c(r.agent,14),st(r)])}; }
 </script>
 </body>
 </html>
