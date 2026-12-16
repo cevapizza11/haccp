@@ -502,7 +502,7 @@ a{color:var(--gold)}
     <div class="topbar-left">
       <div class="topbar-logo">🐚</div>
       <div>
-        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.17/11/2026 16:30</span></div>
+        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.16/12/2026 22:43</span></div>
         <div class="topbar-sub" id="topbar-date">—</div>
       </div>
     </div>
@@ -859,7 +859,7 @@ a{color:var(--gold)}
       <div class="ccp-item">
         <div style="display:flex;align-items:flex-start">
           <span class="ccp-num ccp-red">CCP1</span>
-          <div><div style="font-size:13px;font-weight:600">Cuisson moules vapeur</div><div style="font-size:12px;color:var(--text-2);margin-top:2px">T° cœur ≥ 90°C · ≥ 8 min · Coquilles ouvertes</div><div style="font-size:12px;color:var(--red);margin-top:2px">NC → prolonger cuisson ou écarter lot</div></div>
+          <div><div style="font-size:13px;font-weight:600">Cuisson moules vapeur</div><div style="font-size:12px;color:var(--text-2);margin-top:2px">T° cœur ≥ 90°C pendant 90 secondes · Coquilles ouvertes</div><div style="font-size:12px;color:var(--red);margin-top:2px">NC → prolonger cuisson ou écarter lot</div></div>
         </div>
       </div>
       <div class="ccp-item">
@@ -1271,8 +1271,10 @@ window.addEventListener('offline', () => setSyncState('offline'));
 
 <script>
 // ── UTILS ──────────────────────────────────────────────────────────────
-const NOW = new Date();
-const TODAY = NOW.toISOString().split('T')[0];
+// 16/12/2026 : date et heure lues au moment de chaque enregistrement (avant : heure d'ouverture de l'appli)
+function jourLocal(d=new Date()){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+Object.defineProperty(window,'NOW',{get:()=>new Date()});
+Object.defineProperty(window,'TODAY',{get:()=>jourLocal()});
 const JOURS = ['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
 const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 
@@ -1291,7 +1293,7 @@ function showToast(msg, dur=2800){
 }
 
 function fmtDate(d){ return JOURS[d.getDay()] + ' ' + d.getDate() + ' ' + MOIS[d.getMonth()] + ' ' + d.getFullYear(); }
-function timeNow(){ return NOW.getHours().toString().padStart(2,'0') + ':' + NOW.getMinutes().toString().padStart(2,'0'); }
+function timeNow(){ const d = new Date(); return d.getHours().toString().padStart(2,'0') + ':' + d.getMinutes().toString().padStart(2,'0'); }
 function setBtn(id, loading){
   const b = document.getElementById(id);
   if(!b) return;
@@ -1519,25 +1521,28 @@ document.addEventListener('keydown', e => {
 async function doLogout(){ await window._signOut(window._auth); }
 window.doLogout = doLogout;
 
-// ── INIT ────────────────────────────────────────────────────────────────
-async function initApp(){
+// Remet à jour la date affichée, la session proposée et l'heure de mesure de l'huile
+function majDateEtSession(){
   document.getElementById('topbar-date').textContent = fmtDate(NOW);
   document.getElementById('t-date-sub').textContent = fmtDate(NOW);
-  // Afficher le prénom dans la topbar
-  const prenom = window._prenom || '';
-  if(prenom) document.getElementById('topbar-user').textContent = prenom;
-  // Pré-remplir tous les champs "agent/signé par" avec le prénom
-  fillPrenom(prenom);
-  // Set heure friture
   const hh = document.getElementById('h-heure');
-  if(hh) hh.value = NOW.getHours().toString().padStart(2,'0') + ':' + NOW.getMinutes().toString().padStart(2,'0');
-  // Pré-sélectionner la session selon l'heure
+  if(hh) hh.value = timeNow();
   const h = NOW.getHours();
   let session = 'Ouverture';
   if(h >= 11 && h < 16) session = 'Midi';
   else if(h >= 18 && h < 23) session = 'Fermeture';
   const sel = document.getElementById('t-session');
   if(sel) sel.value = session;
+}
+
+// ── INIT ────────────────────────────────────────────────────────────────
+async function initApp(){
+  majDateEtSession();
+  // Afficher le prénom dans la topbar
+  const prenom = window._prenom || '';
+  if(prenom) document.getElementById('topbar-user').textContent = prenom;
+  // Pré-remplir tous les champs "agent/signé par" avec le prénom
+  fillPrenom(prenom);
   setSyncState('ok');
   refreshHome();
   loadAppareils();
@@ -1548,7 +1553,7 @@ async function initApp(){
   const rptTo = document.getElementById('rpt-to');
   const rptFrom = document.getElementById('rpt-from');
   if(rptTo) rptTo.value = TODAY;
-  if(rptFrom){ const d=new Date(); d.setDate(d.getDate()-30); rptFrom.value=d.toISOString().split('T')[0]; }
+  if(rptFrom){ const d=new Date(); d.setDate(d.getDate()-30); rptFrom.value=jourLocal(d); }
 }
 
 // Pré-remplir tous les champs prénom de l'appli et les bloquer
@@ -1573,6 +1578,7 @@ function goTo(page){
   if(nb) nb.classList.add('active');
   // Re-pré-remplir le prénom à chaque navigation
   fillPrenom(window._prenom || '');
+  if(page==='temps' || page==='huile' || page==='home') majDateEtSession();
   if(page==='home') refreshHome();
   if(page==='history') renderHistory();
   if(page==='fournisseurs') renderFournList();
@@ -1789,7 +1795,7 @@ async function checkAlertes() {
       window._where('date','==',TODAY), window._limit(20));
     const snap = await window._getDocs(q);
     const sessions = snap.docs.map(d => d.data().session);
-    const hNow = NOW.getHours() * 60 + NOW.getMinutes();
+    const _d = new Date(), hNow = _d.getHours() * 60 + _d.getMinutes();
 
     let manquants = [];
     SESSIONS_HEURES.forEach(s => {
@@ -2669,8 +2675,9 @@ async function refreshHome(){
     const ncCount = recs.filter(r => r.hasNC).length;
     const okCount = recs.filter(r => !r.hasNC).length;
     const modules = ['temps','reception','nettoyage','huile','fournisseur','nc'];
-    const done = modules.filter(m => recs.some(r => r.type===m)).length;
-    const pct = Math.round(done/6*100);
+    const attendus = modules.filter(m => m !== 'nc');   // une non-conformité n'est pas un contrôle à faire
+    const done = attendus.filter(m => recs.some(r => r.type===m)).length;
+    const pct = Math.round(done/attendus.length*100);
 
     document.getElementById('s-ok').textContent = okCount;
     document.getElementById('s-nc').textContent = ncCount;
@@ -2699,7 +2706,7 @@ async function refreshHome(){
 function downloadHACCPDoc(){
   // Lien vers le fichier .docx hébergé sur GitHub Pages (à mettre à jour après déploiement)
   // En attendant, ouvre un lien de téléchargement direct
-  const DOCX_URL = 'Plan_HACCP_MouleSmile.docx';
+  const DOCX_URL = 'Plan_HACCP_LaMarmiteBleue.docx';
   const a = document.createElement('a');
   a.href = DOCX_URL;
   a.download = 'Plan_HACCP_MouleSmile.docx';
@@ -2720,8 +2727,8 @@ async function renderHistory(){
   const d30 = new Date(); d30.setDate(d30.getDate()-30);
   const df = document.getElementById('hist-date-from');
   const dt = document.getElementById('hist-date-to');
-  if(!df.value) df.value = d30.toISOString().split('T')[0];
-  if(!dt.value) dt.value = today.toISOString().split('T')[0];
+  if(!df.value) df.value = jourLocal(d30);
+  if(!dt.value) dt.value = jourLocal(today);
   try {
     const q = window._query(window._col('haccp_records'), window._limit(500));
     const snap = await window._getDocs(q);
@@ -2784,6 +2791,7 @@ function buildDetailRows(r){
   if(r.type==='temps'){
     add('Session', r.session);
     add('Responsable', r.agent);
+    (r.appareils||[]).forEach(a=>{ const v=r.releves ? r.releves[a.id] : null; if(v!=null) add(a.nom, v+'°C', v<a.tmin||v>a.tmax?'nc':'ok'); });
     if(r.frigo1) add('Frigo 1', r.frigo1+'°C', parseFloat(r.frigo1)>4||parseFloat(r.frigo1)<-2?'nc':'ok');
     if(r.frigo2) add('Frigo 2', r.frigo2+'°C', parseFloat(r.frigo2)>4||parseFloat(r.frigo2)<-2?'nc':'ok');
     if(r.marinade) add('Bac marinade', r.marinade+'°C', parseFloat(r.marinade)>4||parseFloat(r.marinade)<-2?'nc':'ok');
