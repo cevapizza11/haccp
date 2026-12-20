@@ -553,7 +553,7 @@ a{color:var(--gold)}
     <div class="topbar-left">
       <div class="topbar-logo">🐚</div>
       <div>
-        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.16/12/2026 23:47</span></div>
+        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.20/12/2026 15:40</span></div>
         <div class="topbar-sub" id="topbar-date">—</div>
       </div>
     </div>
@@ -760,13 +760,77 @@ a{color:var(--gold)}
           <div class="field" style="margin:0"><label>Temp. huile (°C)</label><input type="number" id="h-temp" placeholder="170"></div>
           <div class="field" style="margin:0"><label>Couleur visuelle</label><select id="h-couleur"><option>Dorée (OK)</option><option>Brune claire (attention)</option><option>Brune foncée (à changer)</option><option>Noire (à rejeter impérativement)</option></select></div>
         </div>
-        <div class="field"><label>Action effectuée</label><select id="h-action"><option>Aucune — huile conforme</option><option>Filtrage effectué</option><option>Appoint d'huile neuve (complément)</option><option>Vidange complète et renouvellement total</option></select></div>
+        <div class="field"><label>Action effectuée</label><select id="h-action" onchange="majLitresHuile()"><option>Aucune — huile conforme</option><option>Filtrage effectué</option><option>Appoint d'huile neuve (complément)</option><option>Vidange complète et renouvellement total</option></select></div>
+        <div class="field" id="h-litres-wrap" style="display:none"><label id="h-litres-lab">Litres</label><input type="number" id="h-litres" step="0.5" min="0" placeholder="25"></div>
         <div class="sign-row">
           <input class="sign-input" type="text" id="h-signe" placeholder="Signé par (prénom)">
           <button class="btn btn-blue" style="flex:1;margin-top:0" onclick="saveHuile()">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/></svg>Enregistrer
           </button>
         </div>
+      </div>
+
+      <!-- GESTION DE L'HUILE : achats, enlèvements, bilan -->
+      <div style="display:flex;gap:6px;margin:4px 0 10px">
+        <button class="btn" id="hg-tab-achat" style="flex:1;padding:9px;font-size:12px;background:var(--gold);color:white" onclick="ongletHuile('achat')">🛒 Achat</button>
+        <button class="btn" id="hg-tab-collecte" style="flex:1;padding:9px;font-size:12px;background:var(--surface-3);color:white" onclick="ongletHuile('collecte')">♻️ Collecteur</button>
+        <button class="btn" id="hg-tab-bilan" style="flex:1;padding:9px;font-size:12px;background:var(--surface-3);color:white" onclick="ongletHuile('bilan')">📊 Bilan</button>
+      </div>
+
+      <div class="card" id="hg-achat">
+        <div class="card-title">Achat d'huile neuve</div>
+        <div class="card-sub" style="margin-bottom:10px">Pour suivre l'évolution du prix d'achat</div>
+        <div class="grid2">
+          <div class="field" style="margin:0"><label>Date</label><input type="date" id="ha-date"></div>
+          <div class="field" style="margin:0"><label>Fournisseur</label><input type="text" id="ha-fourn" placeholder="Metro, Pomona…"></div>
+        </div>
+        <div class="field" style="margin-top:10px"><label>Produit</label><input type="text" id="ha-produit" placeholder="Huile de friture 25 L"></div>
+        <div class="grid2">
+          <div class="field" style="margin:0"><label>Litres achetés</label><input type="number" id="ha-litres" step="0.5" min="0" placeholder="100" oninput="majPrixHuile()"></div>
+          <div class="field" style="margin:0"><label>Montant total HT (€)</label><input type="number" id="ha-total" step="0.01" min="0" placeholder="250,00" oninput="majPrixHuile()"></div>
+        </div>
+        <div id="ha-prix" style="font-size:13px;color:var(--text-2);margin:8px 0">Prix au litre : —</div>
+        <button class="btn btn-blue" onclick="saveAchatHuile()">Enregistrer l'achat</button>
+      </div>
+
+      <div class="card" id="hg-collecte" style="display:none">
+        <div class="card-title">Enlèvement par le collecteur</div>
+        <div class="card-sub" style="margin-bottom:10px">Huile usagée reprise — gardez le bon d'enlèvement</div>
+        <div class="grid2">
+          <div class="field" style="margin:0"><label>Date</label><input type="date" id="hc-date"></div>
+          <div class="field" style="margin:0"><label>Collecteur</label><input type="text" id="hc-collecteur" placeholder="Fritatrans"></div>
+        </div>
+        <div class="grid2" style="margin-top:10px">
+          <div class="field" style="margin:0"><label>Quantité</label><input type="number" id="hc-qte" step="0.5" min="0" placeholder="180"></div>
+          <div class="field" style="margin:0"><label>Unité</label><select id="hc-unite"><option value="L">Litres</option><option value="kg">Kilos</option></select></div>
+        </div>
+        <div class="grid2" style="margin-top:10px">
+          <div class="field" style="margin:0"><label>Montant reçu (€)</label><input type="number" id="hc-montant" step="0.01" min="0" placeholder="0,00"></div>
+          <div class="field" style="margin:0"><label>N° du bon</label><input type="text" id="hc-bon" placeholder="Bon d'enlèvement"></div>
+        </div>
+        <div class="photo-zone">
+          <label>📷 Photo du bon d'enlèvement</label>
+          <div class="photo-picker" id="photo-picker-huilecollecte">
+            <button type="button" class="photo-add-btn" onclick="triggerPhoto('huilecollecte')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              Ajouter
+            </button>
+            <input type="file" id="photo-input-huilecollecte" accept="image/*" capture="environment" style="display:none" onchange="handlePhoto(this,'huilecollecte')">
+          </div>
+        </div>
+        <button class="btn btn-blue" onclick="saveCollecteHuile()">Enregistrer l'enlèvement</button>
+      </div>
+
+      <div class="card" id="hg-bilan" style="display:none">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px">
+          <div><div class="card-title">Bilan huile</div><div class="card-sub">Achats, vidanges, collecte — par mois</div></div>
+          <select id="hb-annee" onchange="renderBilanHuile()" style="width:auto"></select>
+        </div>
+        <div id="hb-contenu"><div class="empty-state">Chargement…</div></div>
+        <div style="font-size:11px;color:var(--text-2);margin-top:10px;line-height:1.5">
+          Les litres vidangés et ajoutés viennent des contrôles ci-dessus (action « Vidange complète » ou « Appoint » avec les litres saisis). Les kilos sont convertis en litres avec 1 L = 0,92 kg.
+        </div>
+        <button class="btn btn-teal" style="margin-top:10px" onclick="exportBilanHuile()">⬇ Exporter le bilan (CSV)</button>
       </div>
     </div>
 
@@ -922,7 +986,7 @@ a{color:var(--gold)}
           <option value="nettoyage">🧹 Nettoyage</option>
           <option value="huile">🔥 Huile friture</option>
           <option value="fournisseur">📦 Traçabilité</option>
-          <option value="nc">⚠ Non-conformités</option><option value="tour">🔎 Tours de contrôle</option><option value="refroid">⏱ Refroidissement</option><option value="custom">📋 Contrôles perso</option>
+          <option value="nc">⚠ Non-conformités</option><option value="tour">🔎 Tours de contrôle</option><option value="refroid">⏱ Refroidissement</option><option value="custom">📋 Contrôles perso</option><option value="huile_achat">🛒 Achats huile</option><option value="huile_collecte">♻️ Enlèvements huile</option>
         </select>
       </div>
       <div style="display:flex;gap:8px;margin-bottom:12px">
@@ -2695,6 +2759,15 @@ async function saveHuile(){
     signe: document.getElementById('h-signe').value || 'N/A',
     hasNC: tpm >= 25, ts: window._serverTS()
   };
+  const actH = rec.action || '';
+  const litresH = parseFloat(document.getElementById('h-litres').value);
+  if(actH.startsWith('Vidange')){
+    if(!(litresH>0)){ showToast('Indiquer les litres vidangés'); return; }
+    rec.litresVidange = litresH;
+  } else if(actH.startsWith('Appoint')){
+    if(!(litresH>0)){ showToast('Indiquer les litres ajoutés'); return; }
+    rec.litresAppoint = litresH;
+  }
   try {
     setSyncState('syncing');
     await window._addDoc(window._col('haccp_records'), rec);
@@ -2703,10 +2776,189 @@ async function saveHuile(){
     document.getElementById('h-tpm').value=0; updTPM(0);
     document.getElementById('h-temp').value='';
     document.getElementById('h-signe').value='';
+    document.getElementById('h-action').selectedIndex=0; majLitresHuile();
     goTo('home');
   } catch(e){ setSyncState('offline'); showToast('⚠ Sauvegardé en local'); goTo('home'); }
 }
 window.saveHuile = saveHuile;
+
+// ── GESTION DE L'HUILE : vidanges, achats, collecte, bilan ─────────────
+const HUILE_KG_PAR_L = 0.92;
+const HUILE_LITRES_DEFAUT = 25;   // capacité d'une friteuse GGM EFY25N
+
+function majLitresHuile(){
+  const act = document.getElementById('h-action').value;
+  const wrap = document.getElementById('h-litres-wrap');
+  const lab = document.getElementById('h-litres-lab');
+  const inp = document.getElementById('h-litres');
+  if(act.startsWith('Vidange')){
+    wrap.style.display=''; lab.textContent='Litres vidangés (huile jetée)'; inp.placeholder='25';
+    if(!inp.value) inp.value = HUILE_LITRES_DEFAUT;
+  } else if(act.startsWith('Appoint')){
+    wrap.style.display=''; lab.textContent='Litres ajoutés'; inp.value=''; inp.placeholder='5';
+  } else { wrap.style.display='none'; inp.value=''; }
+}
+window.majLitresHuile = majLitresHuile;
+
+function ongletHuile(o){
+  ['achat','collecte','bilan'].forEach(k=>{
+    document.getElementById('hg-'+k).style.display = k===o ? '' : 'none';
+    document.getElementById('hg-tab-'+k).style.background = k===o ? 'var(--gold)' : 'var(--surface-3)';
+  });
+  if(o==='achat' && !document.getElementById('ha-date').value) document.getElementById('ha-date').value = TODAY;
+  if(o==='collecte' && !document.getElementById('hc-date').value) document.getElementById('hc-date').value = TODAY;
+  if(o==='bilan') renderBilanHuile();
+}
+window.ongletHuile = ongletHuile;
+
+function majPrixHuile(){
+  const l = parseFloat(document.getElementById('ha-litres').value);
+  const t = parseFloat(document.getElementById('ha-total').value);
+  document.getElementById('ha-prix').textContent = (l>0 && t>0) ? 'Prix au litre : ' + (t/l).toFixed(3).replace('.',',') + ' € HT' : 'Prix au litre : —';
+}
+window.majPrixHuile = majPrixHuile;
+
+async function saveAchatHuile(){
+  const date = document.getElementById('ha-date').value || TODAY;
+  const litres = parseFloat(document.getElementById('ha-litres').value);
+  const total = parseFloat(document.getElementById('ha-total').value);
+  if(!(litres>0) || !(total>0)){ showToast('Indiquer les litres et le montant HT'); return; }
+  const rec = {
+    type:'huile_achat', gestion:true, date, time:timeNow(), uid:window._uid,
+    fourn: document.getElementById('ha-fourn').value.trim() || '—',
+    produit: document.getElementById('ha-produit').value.trim() || '',
+    litres, total, prixL: Math.round(total/litres*1000)/1000,
+    signe: window._prenom || '', hasNC:false, ts: window._serverTS()
+  };
+  try {
+    setSyncState('syncing');
+    await window._addDoc(window._col('haccp_records'), rec);
+    setSyncState('ok');
+    showToast('✓ Achat enregistré');
+    ['ha-litres','ha-total','ha-produit'].forEach(id=>document.getElementById(id).value='');
+    majPrixHuile();
+  } catch(e){ setSyncState('offline'); showToast('⚠ Erreur : '+e.message,3500); }
+}
+window.saveAchatHuile = saveAchatHuile;
+
+async function saveCollecteHuile(){
+  const date = document.getElementById('hc-date').value || TODAY;
+  const qte = parseFloat(document.getElementById('hc-qte').value);
+  if(!(qte>0)){ showToast('Indiquer la quantité enlevée'); return; }
+  const unite = document.getElementById('hc-unite').value;
+  const litres = unite==='kg' ? qte/HUILE_KG_PAR_L : qte;
+  const rec = {
+    type:'huile_collecte', gestion:true, date, time:timeNow(), uid:window._uid,
+    collecteur: document.getElementById('hc-collecteur').value.trim() || '—',
+    qte, unite, litres: Math.round(litres*10)/10,
+    montant: parseFloat(document.getElementById('hc-montant').value) || 0,
+    bon: document.getElementById('hc-bon').value.trim() || '',
+    signe: window._prenom || '', hasNC:false, ts: window._serverTS()
+  };
+  try {
+    setSyncState('syncing');
+    const photo = await uploadPhoto('huilecollecte', window._uid || 'x');
+    if(photo) rec.photoURL = photo;
+    await window._addDoc(window._col('haccp_records'), rec);
+    setSyncState('ok');
+    showToast('✓ Enlèvement enregistré');
+    ['hc-qte','hc-montant','hc-bon'].forEach(id=>document.getElementById(id).value='');
+    resetPhotoPicker('huilecollecte');
+  } catch(e){ setSyncState('offline'); showToast('⚠ Erreur : '+e.message,3500); }
+}
+window.saveCollecteHuile = saveCollecteHuile;
+
+let _bilanHuile = null;
+const _fmtN = (n,d=0) => (Math.round(n*Math.pow(10,d))/Math.pow(10,d)).toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const MOIS_FR = ['Janv.','Févr.','Mars','Avril','Mai','Juin','Juil.','Août','Sept.','Oct.','Nov.','Déc.'];
+
+async function renderBilanHuile(){
+  const sel = document.getElementById('hb-annee');
+  const an = new Date().getFullYear();
+  if(!sel.options.length){ for(let y=an; y>=an-3; y--) sel.add(new Option(y, y)); sel.value = an; }
+  const annee = sel.value;
+  const el = document.getElementById('hb-contenu');
+  el.innerHTML = '<div class="empty-state">Chargement…</div>';
+  try {
+    const q = window._query(window._col('haccp_records'), window._where('date','>=',annee+'-01-01'), window._where('date','<=',annee+'-12-31'));
+    const snap = await window._getDocs(q);
+    const recs = snap.docs.map(d=>d.data()).filter(r=>['huile','huile_achat','huile_collecte'].includes(r.type))
+      .sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
+    const mois = {};
+    const m = k => mois[k] || (mois[k] = {achL:0, achE:0, vid:0, app:0, colL:0, colE:0});
+    const achats = [], vidanges = {};
+    recs.forEach(r=>{
+      const k = r.date.slice(0,7), o = m(k);
+      if(r.type==='huile_achat'){ o.achL += r.litres||0; o.achE += r.total||0; achats.push(r); }
+      else if(r.type==='huile_collecte'){ o.colL += r.litres||0; o.colE += r.montant||0; }
+      else {
+        if(r.litresVidange){ o.vid += r.litresVidange; (vidanges[r.friteuse] = vidanges[r.friteuse] || []).push(r.date); }
+        if(r.litresAppoint) o.app += r.litresAppoint;
+      }
+    });
+    const cles = Object.keys(mois).sort();
+    const tot = cles.reduce((t,k)=>{ Object.keys(mois[k]).forEach(x=>t[x]=(t[x]||0)+mois[k][x]); return t; }, {achL:0,achE:0,vid:0,app:0,colL:0,colE:0});
+    _bilanHuile = {annee, mois, cles, tot, achats};
+    if(!recs.length){ el.innerHTML = '<div class="empty-state">Aucune donnée huile pour '+annee+'</div>'; return; }
+
+    const tuile = (lab,val,sub='') => `<div style="background:var(--bg);border-radius:8px;padding:10px;text-align:center"><div style="font-size:10px;color:var(--text-2);margin-bottom:4px">${lab}</div><div style="font-size:17px;font-weight:700">${val}</div>${sub?`<div style="font-size:10px;color:var(--text-2);margin-top:2px">${sub}</div>`:''}</div>`;
+    const prixMoyen = tot.achL>0 ? tot.achE/tot.achL : 0;
+    let h = `<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px">
+      ${tuile('Huile achetée', _fmtN(tot.achL)+' L', _fmtN(tot.achE,2)+' € HT')}
+      ${tuile('Prix moyen', prixMoyen ? _fmtN(prixMoyen,3)+' €/L' : '—', 'HT')}
+      ${tuile('Huile vidangée', _fmtN(tot.vid)+' L', 'appoints : '+_fmtN(tot.app)+' L')}
+      ${tuile('Collectée', _fmtN(tot.colL)+' L', _fmtN(tot.colL*HUILE_KG_PAR_L)+' kg · '+_fmtN(tot.colE,2)+' € reçus')}
+    </div>
+    <div style="background:var(--bg);border-radius:8px;padding:10px;margin-bottom:12px;font-size:13px">
+      Coût net de l'huile : <b>${_fmtN(tot.achE - tot.colE,2)} € HT</b>${tot.colL>0 && tot.colE>0 ? ` · reprise moyenne <b>${_fmtN(tot.colE/(tot.colL*HUILE_KG_PAR_L)*1000,0)} €/tonne</b>` : ''}
+      ${tot.vid>tot.colL ? `<div style="font-size:11px;color:var(--orange);margin-top:4px">${_fmtN(tot.vid-tot.colL)} L vidangés pas encore enlevés (en fût)</div>` : ''}
+    </div>`;
+
+    const th = 'style="text-align:right;padding:4px 3px;font-weight:600;color:var(--text-2)"', td = 'style="text-align:right;padding:4px 3px"';
+    h += `<div style="font-size:13px;font-weight:600;margin-bottom:6px">Par mois</div>
+    <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:11px">
+      <tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:4px 3px">Mois</th><th ${th}>Acheté</th><th ${th}>€ HT</th><th ${th}>€/L</th><th ${th}>Vidangé</th><th ${th}>Collecté</th><th ${th}>Reçu</th></tr>
+      ${cles.map(k=>{ const o=mois[k]; return `<tr style="border-bottom:1px solid var(--border)"><td style="padding:4px 3px">${MOIS_FR[+k.slice(5)-1]}</td><td ${td}>${_fmtN(o.achL)} L</td><td ${td}>${_fmtN(o.achE,0)}</td><td ${td}>${o.achL?_fmtN(o.achE/o.achL,2):'—'}</td><td ${td}>${_fmtN(o.vid)} L</td><td ${td}>${_fmtN(o.colL)} L</td><td ${td}>${_fmtN(o.colE,0)} €</td></tr>`; }).join('')}
+    </table></div>`;
+
+    if(achats.length){
+      h += `<div style="font-size:13px;font-weight:600;margin:12px 0 6px">Évolution du prix d'achat</div>`;
+      h += achats.slice().reverse().map((a,i,arr)=>{
+        const prev = arr[i+1];
+        let var_ = '';
+        if(prev && prev.prixL){ const p = (a.prixL-prev.prixL)/prev.prixL*100;
+          var_ = Math.abs(p)<0.05 ? '<span style="color:var(--text-2)">=</span>' : `<span style="color:${p>0?'var(--red)':'var(--green)'}">${p>0?'▲ +':'▼ '}${_fmtN(p,1)} %</span>`; }
+        return `<div class="record-item"><div><div class="rec-title">${_fmtN(a.prixL,3)} €/L HT ${var_}</div><div class="rec-meta">${a.date.split('-').reverse().join('/')} · ${a.fourn} · ${_fmtN(a.litres)} L · ${_fmtN(a.total,2)} €</div></div></div>`;
+      }).join('');
+    }
+
+    const durees = Object.keys(vidanges).sort().map(f=>{
+      const ds = vidanges[f].map(d=>new Date(d+'T12:00'));
+      if(ds.length<2) return `<div style="font-size:12px;padding:3px 0">${f} : ${ds.length} vidange${ds.length>1?'s':''} — pas encore de durée</div>`;
+      const ecarts = ds.slice(1).map((d,i)=>(d-ds[i])/86400000);
+      const moy = ecarts.reduce((s,x)=>s+x,0)/ecarts.length;
+      return `<div style="font-size:12px;padding:3px 0">${f} : ${ds.length} vidanges · huile gardée <b>${_fmtN(moy,1)} jours</b> en moyenne</div>`;
+    });
+    if(durees.length) h += `<div style="font-size:13px;font-weight:600;margin:12px 0 6px">Durée de vie de l'huile par friteuse</div>${durees.join('')}`;
+    el.innerHTML = h;
+  } catch(e){ el.innerHTML = '<div class="empty-state">Erreur : '+e.message+'</div>'; }
+}
+window.renderBilanHuile = renderBilanHuile;
+
+function exportBilanHuile(){
+  if(!_bilanHuile || !_bilanHuile.cles.length){ showToast('Aucune donnée à exporter'); return; }
+  const {annee, mois, cles, tot} = _bilanHuile;
+  const n = (x,d=2) => (Math.round(x*Math.pow(10,d))/Math.pow(10,d)).toString().replace('.',',');
+  const lignes = [['Mois','Litres achetés','Montant HT (€)','Prix moyen (€/L)','Litres vidangés','Litres ajoutés','Litres collectés','Kg collectés','Montant reçu (€)','Coût net (€)']];
+  cles.forEach(k=>{ const o=mois[k]; lignes.push([MOIS_FR[+k.slice(5)-1]+' '+annee, n(o.achL,1), n(o.achE), o.achL?n(o.achE/o.achL,3):'', n(o.vid,1), n(o.app,1), n(o.colL,1), n(o.colL*HUILE_KG_PAR_L,1), n(o.colE), n(o.achE-o.colE)]); });
+  lignes.push(['Total '+annee, n(tot.achL,1), n(tot.achE), tot.achL?n(tot.achE/tot.achL,3):'', n(tot.vid,1), n(tot.app,1), n(tot.colL,1), n(tot.colL*HUILE_KG_PAR_L,1), n(tot.colE), n(tot.achE-tot.colE)]);
+  const csv = '\ufeff' + lignes.map(l=>l.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download = 'Bilan_huile_'+annee+'.csv'; a.click();
+  showToast('⬇ Bilan exporté');
+}
+window.exportBilanHuile = exportBilanHuile;
 
 // ── FOURNISSEURS ────────────────────────────────────────────────────────
 async function saveFourn(){
@@ -2796,7 +3048,8 @@ async function renderNCList(){
 // ── HOME REFRESH ────────────────────────────────────────────────────────
 const typeLabels = {
   temps:'🌡 Températures', reception:'🚚 Réception', nettoyage:'🧹 Nettoyage',
-  huile:'🔥 Huile friture', fournisseur:'📦 Traçabilité', nc:'⚠ Non-conformité'
+  huile:'🔥 Huile friture', fournisseur:'📦 Traçabilité', nc:'⚠ Non-conformité',
+  huile_achat:'🛒 Achat huile neuve', huile_collecte:'♻️ Enlèvement huile usagée'
 };
 async function refreshHome(){
   if(!window._uid) return;
@@ -2806,7 +3059,7 @@ async function refreshHome(){
       window._where('date','==',TODAY),
       window._limit(50));
     const snap = await window._getDocs(q);
-    const recs = snap.docs.map(d => d.data()).sort((a,b)=>(b.time||'').localeCompare(a.time||''));
+    const recs = snap.docs.map(d => d.data()).filter(r => !r.gestion).sort((a,b)=>(b.time||'').localeCompare(a.time||''));
 
     const ncCount = recs.filter(r => r.hasNC).length;
     const okCount = recs.filter(r => !r.hasNC).length;
@@ -2916,7 +3169,8 @@ window.renderHistList = renderHistList;
 const typeLabelsLong = {
   temps:'Relevé de températures', reception:'Réception marchandises',
   nettoyage:'Nettoyage / Désinfection', huile:'Contrôle huile de friture',
-  fournisseur:'Traçabilité fournisseur', nc:'Non-conformité'
+  fournisseur:'Traçabilité fournisseur', nc:'Non-conformité',
+  huile_achat:'Achat d\'huile neuve', huile_collecte:'Enlèvement d\'huile usagée'
 };
 
 function buildDetailRows(r){
@@ -2956,7 +3210,22 @@ function buildDetailRows(r){
     add('Temp. huile', r.temp ? r.temp+'°C' : '—');
     add('Couleur', r.couleur);
     add('Action effectuée', r.action);
+    if(r.litresVidange) add('Litres vidangés', r.litresVidange+' L');
+    if(r.litresAppoint) add('Litres ajoutés', r.litresAppoint+' L');
     add('Signé par', r.signe);
+  } else if(r.type==='huile_achat'){
+    add('Fournisseur', r.fourn);
+    add('Produit', r.produit);
+    add('Litres', r.litres+' L');
+    add('Montant HT', (r.total||0).toFixed(2)+' €');
+    add('Prix au litre', (r.prixL||0).toFixed(3)+' € HT');
+    add('Saisi par', r.signe);
+  } else if(r.type==='huile_collecte'){
+    add('Collecteur', r.collecteur);
+    add('Quantité', r.qte+' '+(r.unite||'L'));
+    add('Montant reçu', (r.montant||0).toFixed(2)+' €');
+    add('N° du bon', r.bon);
+    add('Saisi par', r.signe);
   } else if(r.type==='fournisseur'){
     add('Fournisseur', r.fourn);
     add('Produit', r.produit);
