@@ -553,7 +553,7 @@ a{color:var(--gold)}
     <div class="topbar-left">
       <div class="topbar-logo">🐚</div>
       <div>
-        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.20/12/2026 15:40</span></div>
+        <div class="topbar-title">Moule & Smile <span style="font-size:10px;font-weight:400;opacity:.6">v.23/12/2026 12:50</span></div>
         <div class="topbar-sub" id="topbar-date">—</div>
       </div>
     </div>
@@ -951,6 +951,7 @@ a{color:var(--gold)}
       <div id="cc-edit"></div>
       <div class="section-label" style="margin-top:0">Mes contrôles</div><div id="cc-list"></div>
       <button class="btn btn-blue" onclick="editerCtrl()">+ Créer un contrôle</button>
+      <div id="cc-adou"></div>
       <div class="section-label">Ou partir d'un modèle</div><div class="m-chips" id="cc-mod"></div>
     </div>
     <div class="page" id="page-tour">
@@ -1207,7 +1208,7 @@ a{color:var(--gold)}
         <p><b>Relevés manquants</b> tours de contrôle et relevé du midi : alerte à <span class="hlim"></span>.</p>
         <p><b>Refroidissement</b> 10 °C à cœur en 2 h maximum. Orange à 1 h 30, rouge et NC critique après 2 h.</p>
         <p><b>Remise en température</b> 63 °C à cœur en 1 h maximum. Orange à 45 min, rouge et NC critique après 1 h.</p>
-        <p><b>Contrôles personnalisés</b> réponse « Non » ou mesure hors de tes limites : NC modérée.</p>
+        <p><b>Contrôles personnalisés</b> réponse « Non » ou mesure hors de tes limites : NC modérée. Adoucisseur, si ajouté : dureté de 4 à 6 °f en sortie, bac à sel au moins à moitié.</p>
         <p><b>Tours de contrôle</b> points ★ comptés double. Moins de 80 % ou un point ★ non conforme : tour en NC. Températures obligatoires. Mesure hors limite : point non conforme. <b>Cuisson test des moules</b> avant chaque service : 90 °C à cœur tenus 90 secondes et coquilles ouvertes, sinon on prolonge la cuisson. Test non validé : pas de moules au service.</p>
         <p><b>Score sur 100</b> contrôles faits sur 7 jours : 50. NC ouvertes : 25 (−5 mineure, −10 modérée, −20 critique). Résultats conformes : 15. Actions correctives à l'heure : 10 (−5 par retard). Vert dès 85, orange dès 70, rouge en dessous.</p>
         <p class="card-sub">Les durées de 2 h et 1 h viennent de l'arrêté du 21 décembre 2009 (annexe IV), écrit pour la restauration collective. Ici elles servent de repère de bonne pratique.</p>
@@ -3997,6 +3998,15 @@ const MODELES=[
   {nom:'Lave-vaisselle',icon:'🍽️',freq:'semaine',points:[{l:'Température de rinçage',t:'nb',min:80,max:95,u:'°C'}]},
   {nom:'Trousse de secours',icon:'🩹',freq:'mois',points:[{l:'Trousse complète',t:'oui'},{l:'Dates vérifiées',t:'oui'}]}
 ];
+// Pack adoucisseur général (duplex 2 × 30 L) : ajouté en une fois depuis « Gérer »
+const ADOUCISSEUR=[
+  {nom:'Adoucisseur : niveau de sel',icon:'🧂',freq:'semaine',aide:'Ouvrir le bac à sel. S\'il est rempli à moins de la moitié, ajouter des pastilles EN 973 type A. Casser la croûte s\'il y en a une. En juillet-août, le faire deux fois par semaine.\nBac trouvé vide : remplir, attendre 2 à 3 h, lancer une régénération, puis tester la dureté.',points:[{l:'Bac rempli au moins à moitié (après ajout)',t:'oui'},{l:'Pas de croûte de sel',t:'oui'},{l:'Nombre de sacs ajoutés (0 si aucun)',t:'txt'}]},
+  {nom:'Adoucisseur : dureté de l\'eau',icon:'💧',freq:'mois',aide:'Faire couler l\'eau adoucie 1 minute, tremper la bandelette et lire le résultat. À refaire après chaque remise en service.\nAu-dessus de 6 °f : vérifier le sel, le by-pass et la prise, lancer une régénération, puis retester. Si c\'est toujours trop haut, prévenir Thomas : risque de tartre dans les cuiseurs Hobart.',points:[{l:'Dureté en sortie',t:'nb',min:4,max:6,u:'°f'}]},
+  {nom:'Adoucisseur : préfiltre',icon:'🔧',freq:'libre',aide:'À l\'ouverture et en milieu de saison. Couper l\'eau, changer la cartouche 25 microns, laver le bol, rouvrir doucement et vérifier l\'absence de fuite.',points:[{l:'Cartouche changée',t:'oui'},{l:'Aucune fuite',t:'oui'}]},
+  {nom:'Adoucisseur : fermeture annuelle',icon:'❄️',freq:'libre',aide:'Une fois par an, en fin de saison, dans cet ordre.',points:[{l:'Les deux bouteilles régénérées',t:'oui'},{l:'Bac à sel vidé et lavé',t:'oui'},{l:'Injecteur nettoyé',t:'oui'},{l:'Eau coupée et by-pass en place',t:'oui'},{l:'Appareil protégé du gel',t:'oui'}]},
+  {nom:'Adoucisseur : réouverture',icon:'☀️',freq:'libre',aide:'Une fois par an, avant le premier service. Désinfecter la résine avec un produit adapté, selon sa notice.\nNe pas utiliser l\'eau adoucie en cuisine tant que le rinçage n\'est pas fini et que la dureté n\'est pas conforme.',points:[{l:'Sel remis dans le bac',t:'oui'},{l:'Produit de désinfection utilisé',t:'txt'},{l:'Les deux bouteilles régénérées',t:'oui'},{l:'Rinçage long terminé',t:'oui'},{l:'Dureté en sortie',t:'nb',min:4,max:6,u:'°f'}]}
+];
+const adouManquants=()=>ADOUCISSEUR.filter(a=>!_ctrls.some(c=>c.nom===a.nom));
 let _ctrls=[], _ctrl=null, _edit=null;
 async function chargerCtrls(){ const s=await window._getDoc(window._doc('config','controles')); _ctrls=s.exists()?s.data().list||[]:[]; }
 const sauverCtrls=m=>ecrire(()=>window._setDoc(window._doc('config','controles'),{list:_ctrls}),m);
@@ -4005,10 +4015,10 @@ async function renderControles(){
   await chargerCtrls(); const r=(await lireRecs()).filter(x=>x.type==='custom');
   $i('ct-gerer').style.display=isManager()?'':'none'; $i('ct-form').innerHTML='';
   $i('ct-list').innerHTML=_ctrls.map(c=>{ const d=r.filter(x=>x.ctrlId===c.id).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time))[0], fait=d&&c.freq!=='libre'&&d.date>=debutPeriode(c.freq);
-    return `<button class="ct-row" onclick="ouvrirCtrl('${X(c.id)}')"><span class="ct-ic">${X(c.icon||'📋')}</span><span class="ct-b"><b>${X(c.nom)}</b><small>${FREQ[c.freq]}${d?' · dernier le '+frJ(d.date):' · jamais fait'}</small></span><span class="status-pill ${fait?'pill-ok':c.freq==='libre'?'':'pill-warn'}">${fait?'Fait':c.freq==='libre'?'Ouvrir':'À faire'}</span></button>`; }).join('')||'<div class="card"><div class="empty-state">Aucun contrôle. Ajoute le premier avec « Gérer ».</div></div>';
+    return `<button class="ct-row" onclick="ouvrirCtrl('${X(c.id)}')"><span class="ct-ic">${X(c.icon||'📋')}</span><span class="ct-b"><b>${X(c.nom)}</b><small>${FREQ[c.freq]}${d?' · dernier le '+frJ(d.date):(c.freq==='libre'?' · pas de relevé récent':' · jamais fait')}</small></span><span class="status-pill ${fait?'pill-ok':c.freq==='libre'?'':'pill-warn'}">${fait?'Fait':c.freq==='libre'?'Ouvrir':'À faire'}</span></button>`; }).join('')||'<div class="card"><div class="empty-state">Aucun contrôle. Ajoute le premier avec « Gérer ».</div></div>';
 }
 function ouvrirCtrl(id){ _ctrl=_ctrls.find(c=>c.id===id); if(!_ctrl) return;
-  $i('ct-list').innerHTML=''; $i('ct-form').innerHTML=`<div class="card"><div class="card-head"><span class="ct-ic">${X(_ctrl.icon)}</span><div><div class="card-title">${X(_ctrl.nom)}</div><div class="card-sub">${FREQ[_ctrl.freq]}</div></div></div>
+  $i('ct-list').innerHTML=''; $i('ct-form').innerHTML=`<div class="card"><div class="card-head"><span class="ct-ic">${X(_ctrl.icon)}</span><div><div class="card-title">${X(_ctrl.nom)}</div><div class="card-sub">${FREQ[_ctrl.freq]}</div></div></div>${_ctrl.aide?`<div class="info-block" style="margin-bottom:14px"><p style="white-space:pre-line">${X(_ctrl.aide)}</p></div>`:''}
    ${_ctrl.points.map((p,i)=>`<div class="field" data-p="${i}"><label id="cl${i}">${X(p.l)}${p.t==='nb'?` (entre ${nbTxt(p.min)} et ${nbTxt(p.max)} ${X(p.u)})`:''}</label>${p.t==='oui'?`<div class="type-seg" role="group" aria-labelledby="cl${i}" style="margin:0"><button type="button" onclick="segChoix(this,'Oui')">Oui</button><button type="button" onclick="segChoix(this,'Non')">Non</button></div>`:`<input type="text" aria-labelledby="cl${i}" oninput="majCtrlNC()" placeholder="${p.t==='nb'?X(p.u):''}">`}</div>`).join('')}
    <div class="field" id="ct-act" style="display:none"><label for="ct-action">Hors limite : action corrective faite</label><textarea id="ct-action" placeholder="Ce que tu as fait pour corriger"></textarea></div>
    <div class="m-duo"><button class="btn btn-teal" onclick="renderControles()">Annuler</button><button class="btn btn-blue" onclick="validerCtrl()">Valider</button></div></div>`; scrollTo(0,0); }
@@ -4020,15 +4030,18 @@ async function validerCtrl(){ const reps=lireCtrl(), v=reps.find(r=>!r.v); if(v)
     if(nc) await window._addDoc(window._col('haccp_records'),{...base(),type:'nc',typeNC:_ctrl.nom,desc:reps.filter(r=>!r.ok).map(r=>r.l+' : '+r.v).join(' / '),grav:'2',agent:window._prenom||'N/A',action,statut:'open',hasNC:true}); },nc?'⚠ Enregistré, non-conformité créée':'✓ Contrôle enregistré'); renderControles(); }
 async function renderCtrlCfg(){ await chargerCtrls(); _edit=null; $i('cc-edit').innerHTML='';
   $i('cc-list').innerHTML=_ctrls.map(c=>`<div class="appareil-item"><div class="appareil-icon">${X(c.icon)}</div><div class="appareil-body"><div class="appareil-name">${X(c.nom)}</div><div class="appareil-range">${FREQ[c.freq]} · ${c.points.length} point${c.points.length>1?'s':''}</div></div><button class="role-toggle" onclick="editerCtrl('${X(c.id)}')">Modifier</button><button class="role-toggle" style="color:var(--red)" onclick="supprCtrl('${X(c.id)}')">Retirer</button></div>`).join('')||'<div class="empty-state">Aucun contrôle</div>';
-  $i('cc-mod').innerHTML=MODELES.map((m,i)=>_ctrls.some(c=>c.nom===m.nom)?'':`<button class="cat-chip" onclick="editerCtrl(null,${i})">${m.icon} ${X(m.nom)}</button>`).join(''); }
+  $i('cc-mod').innerHTML=MODELES.map((m,i)=>_ctrls.some(c=>c.nom===m.nom)?'':`<button class="cat-chip" onclick="editerCtrl(null,${i})">${m.icon} ${X(m.nom)}</button>`).join('');
+  const n=adouManquants().length; $i('cc-adou').innerHTML=n?`<div class="card"><div class="card-title">Adoucisseur d'eau</div><div class="card-sub" style="margin-bottom:10px">Sel, dureté, préfiltre, fermeture et réouverture. À ajouter quand l'appareil est posé : les contrôles comptent ensuite dans le score.</div><button class="btn btn-blue" style="margin:0" onclick="ajouterAdou(this)">🧂 Ajouter ${n>1?'les '+n+' contrôles':'le contrôle manquant'}</button></div>`:''; }
+async function ajouterAdou(b){ b.disabled=true; const avant=_ctrls; try{ await chargerCtrls(); const t=Date.now().toString(36); _ctrls=[..._ctrls,...adouManquants().map((a,i)=>({...JSON.parse(JSON.stringify(a)),id:'k'+t+i,cree:TODAY}))]; await sauverCtrls('✓ Contrôles adoucisseur ajoutés'); }catch(e){ _ctrls=avant; b.disabled=false; return; } renderCtrlCfg(); }
 function editerCtrl(id,mod){ const s=id?_ctrls.find(c=>c.id===id):mod!=null?MODELES[mod]:{nom:'',icon:'📋',freq:'jour',points:[{l:'',t:'oui'}]}; _edit=JSON.parse(JSON.stringify(s)); dessinerEdit(); }
 function dessinerEdit(){ const e=_edit; $i('cc-edit').innerHTML=`<div class="card"><div class="card-title" style="margin-bottom:12px">${e.id?'Modifier':'Nouveau contrôle'}</div>
   <div class="ed-nom"><div class="field"><label for="ce-ic">Icône</label><input id="ce-ic" type="text" maxlength="8" value="${X(e.icon)}"></div><div class="field"><label for="ce-nom">Nom du contrôle</label><input id="ce-nom" type="text" value="${X(e.nom)}" placeholder="Ex : Contrôle de la machine à glaçons"></div></div>
   <div class="field"><label for="ce-fr">Fréquence</label><select id="ce-fr">${Object.entries(FREQ).map(([k,v])=>`<option value="${k}" ${k===e.freq?'selected':''}>${v}</option>`).join('')}</select></div>
+  <div class="field"><label for="ce-aide">Consigne pour l'équipe (facultatif)</label><textarea id="ce-aide" placeholder="Comment faire, et quoi faire en cas de problème">${X(e.aide||'')}</textarea></div>
   <div class="section-label">Points à vérifier</div>${e.points.map((p,i)=>`<div class="ed-pt" data-i="${i}"><div class="field"><label>Point ${i+1}</label><input class="p-l" type="text" value="${X(p.l)}" placeholder="Ex : Bac propre" aria-label="Intitulé du point ${i+1}"></div><div class="m-duo"><select class="p-t" aria-label="Type de réponse" onchange="syncEdit();dessinerEdit()"><option value="oui" ${p.t==='oui'?'selected':''}>Oui / Non</option><option value="nb" ${p.t==='nb'?'selected':''}>Mesure avec limites</option><option value="txt" ${p.t==='txt'?'selected':''}>Texte libre</option></select>${e.points.length>1?`<button class="role-toggle" style="color:var(--red)" onclick="syncEdit();_edit.points.splice(${i},1);dessinerEdit()">Enlever</button>`:''}</div>${p.t==='nb'?`<div class="ed-nb"><input class="p-mi" type="text" aria-label="Minimum" placeholder="Min" value="${X(p.min??'')}"><input class="p-ma" type="text" aria-label="Maximum" placeholder="Max" value="${X(p.max??'')}"><input class="p-u" type="text" aria-label="Unité" placeholder="°C" value="${X(p.u||'°C')}"></div>`:''}</div>`).join('')}
   <button class="m-lien" style="color:var(--gold)" onclick="syncEdit();_edit.points.push({l:'',t:'oui'});dessinerEdit()">+ Ajouter un point</button>
   <div class="m-duo"><button class="btn btn-teal" onclick="renderCtrlCfg()">Annuler</button><button class="btn btn-blue" onclick="enregCtrl()">Enregistrer</button></div></div>`; $i('cc-edit').scrollIntoView({block:'start'}); }
-function syncEdit(){ _edit.icon=$i('ce-ic').value.trim()||'📋'; _edit.nom=$i('ce-nom').value.trim(); _edit.freq=$i('ce-fr').value; _edit.points=[...document.querySelectorAll('.ed-pt')].map(d=>{ const g=c=>d.querySelector(c)?.value.trim(), t=g('.p-t'), p={l:g('.p-l'),t}; if(t==='nb'){ p.min=nb(g('.p-mi')); p.max=nb(g('.p-ma')); p.u=g('.p-u')||'°C'; } return p; }); }
+function syncEdit(){ _edit.icon=$i('ce-ic').value.trim()||'📋'; _edit.nom=$i('ce-nom').value.trim(); _edit.freq=$i('ce-fr').value; _edit.aide=$i('ce-aide').value.trim(); _edit.points=[...document.querySelectorAll('.ed-pt')].map(d=>{ const g=c=>d.querySelector(c)?.value.trim(), t=g('.p-t'), p={l:g('.p-l'),t}; if(t==='nb'){ p.min=nb(g('.p-mi')); p.max=nb(g('.p-ma')); p.u=g('.p-u')||'°C'; } return p; }); }
 async function enregCtrl(){ syncEdit(); const e=_edit; if(!e.nom){ showToast('Donne un nom au contrôle'); return; } if(e.points.some(p=>!p.l)){ showToast('Un point n\'a pas d\'intitulé'); return; } if(e.points.some(p=>p.t==='nb'&&(p.min==null||p.max==null||p.min>p.max))){ showToast('Vérifie les limites min et max'); return; }
   if(e.id) _ctrls=_ctrls.map(c=>c.id===e.id?e:c); else _ctrls.push({...e,id:'k'+Date.now().toString(36),cree:TODAY}); await sauverCtrls('✓ Contrôle enregistré'); renderCtrlCfg(); }
 async function supprCtrl(id){ const c=_ctrls.find(x=>x.id===id); if(!await dlgConfirm(`Retirer « ${c.nom} » ?\n\nLes contrôles déjà faits restent dans l'historique.`)) return; _ctrls=_ctrls.filter(x=>x.id!==id); await sauverCtrls('Contrôle retiré'); renderCtrlCfg(); }
